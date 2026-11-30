@@ -1,6 +1,6 @@
 {
   "version": "v2",
-  "generatedAt": "2026-11-20T16:14:09.211Z",
+  "generatedAt": "2026-11-24T14:51:18.628Z",
   "datasets": [
     {
       "id": "v2_Semi_Private",
@@ -5200,6 +5200,54 @@
       "score": 0.4930555555555555,
       "costPerTask": 0.14446424166666655,
       "resultsUrl": "/results/thinky-inkling-2-mini",
+      "display": true
+    },
+    {
+      "datasetId": "v2_Semi_Private",
+      "datasetDisplayName": "ARC-AGI-2",
+      "modelId": "google-gemini-4-neon-high",
+      "modelDisplayName": "Gemini 4 Neon (High)",
+      "modelType": "CoT",
+      "modelGroup": "google-gemini-4-neon",
+      "modelReleaseDate": "2026-11-18T00:00:00.000Z",
+      "providerId": "Google",
+      "providerDisplayName": "Google",
+      "providerColor": "#4ecc30ff",
+      "score": 0.9083333333333333,
+      "costPerTask": 0.8732658999999999,
+      "resultsUrl": "/results/google-gemini-4-neon",
+      "display": true
+    },
+    {
+      "datasetId": "v2_Semi_Private",
+      "datasetDisplayName": "ARC-AGI-2",
+      "modelId": "google-gemini-4-neon-medium",
+      "modelDisplayName": "Gemini 4 Neon (Medium)",
+      "modelType": "CoT",
+      "modelGroup": "google-gemini-4-neon",
+      "modelReleaseDate": "2026-11-18T00:00:00.000Z",
+      "providerId": "Google",
+      "providerDisplayName": "Google",
+      "providerColor": "#4ecc30ff",
+      "score": 0.9375,
+      "costPerTask": 0.5537119999999998,
+      "resultsUrl": "/results/google-gemini-4-neon",
+      "display": true
+    },
+    {
+      "datasetId": "v2_Semi_Private",
+      "datasetDisplayName": "ARC-AGI-2",
+      "modelId": "google-gemini-4-neon-low",
+      "modelDisplayName": "Gemini 4 Neon (Low)",
+      "modelType": "CoT",
+      "modelGroup": "google-gemini-4-neon",
+      "modelReleaseDate": "2026-11-18T00:00:00.000Z",
+      "providerId": "Google",
+      "providerDisplayName": "Google",
+      "providerColor": "#4ecc30ff",
+      "score": 0.9375,
+      "costPerTask": 0.32222969999999995,
+      "resultsUrl": "/results/google-gemini-4-neon",
       "display": true
     }
   ]

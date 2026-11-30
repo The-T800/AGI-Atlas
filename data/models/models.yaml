@@ -1322,6 +1322,15 @@
   provider: Google DeepMind
   release_date: '2026-11-12'
   release_source: https://epoch.ai/data/benchmark_data.zip
+- id: gemini-4-neon-high
+  name: Gemini 4 Neon (High)
+  provider: Google
+- id: gemini-4-neon-low
+  name: Gemini 4 Neon (Low)
+  provider: Google
+- id: gemini-4-neon-medium
+  name: Gemini 4 Neon (Medium)
+  provider: Google
 - id: gemini-4-neon-xhigh-gemini-4-neon-xhigh
   name: Gemini 4 Neon (xhigh) [gemini-4-neon_xhigh]
   provider: Google DeepMind
@@ -2553,6 +2562,11 @@
 - id: inkling-2-mini-xhigh
   name: Inkling 2 Mini (XHigh)
   provider: Thinking Machines
+- id: inkling-2-mini-xhigh-inkling-2-mini-xhigh
+  name: Inkling 2 Mini (xhigh) [inkling-2-mini_xhigh]
+  provider: Thinking Machines
+  release_date: '2026-11-20'
+  release_source: https://epoch.ai/data/benchmark_data.zip
 - id: inkling-2-small-provider-adapter-xhigh
   name: Inkling 2 Small - Provider Adapter (XHigh)
   provider: Thinking Machines
@@ -3661,6 +3675,11 @@
 - id: qwen-3-vl-235-b-a-22-b
   name: Qwen3-VL-235B-A22B
   provider: Alibaba
+- id: qwen-4-max-xhigh-qwen-4-max-xhigh
+  name: Qwen4-Max (xhigh) [qwen4-max_xhigh]
+  provider: Alibaba
+  release_date: '2026-11-16'
+  release_source: https://epoch.ai/data/benchmark_data.zip
 - id: qwen-audio
   name: Qwen-Audio
   provider: Alibaba
