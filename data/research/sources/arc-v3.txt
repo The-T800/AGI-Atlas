@@ -1,6 +1,6 @@
 {
   "version": "v3",
-  "generatedAt": "2026-11-19T20:40:35.849Z",
+  "generatedAt": "2026-12-04T23:23:47.832Z",
   "datasets": [
     {
       "id": "v3_Semi_Private",
@@ -9,6 +9,26 @@
     }
   ],
   "evaluations": [
+    {
+      "datasetId": "v3_Semi_Private",
+      "datasetDisplayName": "ARC-AGI-3",
+      "modelId": "tufa-labs-2026",
+      "modelDisplayName": "Tufa Labs",
+      "modelType": "Custom",
+      "modelGroup": "Kaggle",
+      "modelReleaseDate": "2026-12-04T00:00:00.000Z",
+      "providerId": "ARC Prize 2026",
+      "providerDisplayName": "ARC Prize 2026",
+      "providerColor": "#ff841cff",
+      "score": 0.7256,
+      "costPerTask": 0.22,
+      "cost": 12.105,
+      "resultsUrl": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/general-approaches-now-beat-domain-specific-tricks",
+      "display": true,
+      "chartLabel": "ARC Prize 2026",
+      "tooltipTitle": "ARC Prize 2026 winner\nTufa Labs",
+      "tooltipNote": "Kaggle competition score on the Private dataset, not the Semi-Private dataset (1st place, ARC Prize 2026 v3). Tufa Labs built its own harness; this score did not use the Standard harness. Click to read the Kaggle write-up. Estimated Private dataset cost: approximately $12.11 total for 55 games at approximately $0.22/game. This is half of the $24.21 estimate for 9 hours on RTX GPUs at $2.69/hour across 110 Semi-Private and Private games."
+    },
     {
       "datasetId": "v3_Semi_Private",
       "datasetDisplayName": "ARC-AGI-3",
@@ -499,7 +519,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.5481905163612231,
-      "cost": 40704.722830000006,
+      "cost": 40704.72283,
       "resultsUrl": "/results/openai-gpt-6-astra",
       "display": true
     },
@@ -515,7 +535,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.3858757449733784,
-      "cost": 48090.34598999999,
+      "cost": 48090.34599,
       "resultsUrl": "/results/openai-gpt-6-astra",
       "display": true
     },
@@ -531,7 +551,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.17452190401133805,
-      "cost": 38166.47030000001,
+      "cost": 38166.4703,
       "resultsUrl": "/results/openai-gpt-6-astra",
       "display": true
     },
@@ -784,7 +804,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.005072886313635385,
-      "cost": 223.17200050000002,
+      "cost": 223.1720005,
       "resultsUrl": "/results/openai-gpt-6-luna",
       "display": true,
       "pointShape": "circle"
@@ -801,7 +821,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.0037847731587690087,
-      "cost": 223.89528660000002,
+      "cost": 223.8952866,
       "resultsUrl": "/results/openai-gpt-6-luna",
       "display": true,
       "pointShape": "circle"
@@ -818,7 +838,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.003161200923817726,
-      "cost": 213.71995940000002,
+      "cost": 213.7199594,
       "resultsUrl": "/results/openai-gpt-6-luna",
       "display": true,
       "pointShape": "circle"
@@ -835,7 +855,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.002374807559887363,
-      "cost": 214.29109010000002,
+      "cost": 214.2910901,
       "resultsUrl": "/results/openai-gpt-6-luna",
       "display": true,
       "pointShape": "circle"
@@ -2264,7 +2284,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.7030613806710849,
-      "cost": 24168.9116528,
+      "cost": 29505.9172,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2281,7 +2301,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.5651331665739736,
-      "cost": 27866.8349092,
+      "cost": 35382.147904,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2298,7 +2318,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.5799685677649193,
-      "cost": 29334.1386152,
+      "cost": 37525.414192,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2315,7 +2335,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.4400424706195825,
-      "cost": 27556.6512736,
+      "cost": 36539.140704,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2332,7 +2352,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.38734558170278127,
-      "cost": 28620.8817984,
+      "cost": 37823.536328,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2349,7 +2369,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.9980414425292128,
-      "cost": 4106.9577648,
+      "cost": 12978.126408,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2366,7 +2386,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 1,
-      "cost": 4112.399250400001,
+      "cost": 13357.551688,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2383,7 +2403,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.9979754933183766,
-      "cost": 3878.2227588000005,
+      "cost": 14019.11812,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2400,7 +2420,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.9779171387477072,
-      "cost": 4848.1211724,
+      "cost": 16853.008448,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2417,7 +2437,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.9509489790948221,
-      "cost": 7402.799616800001,
+      "cost": 24571.782096,
       "resultsUrl": "/results/openai-gpt-6-2-astra",
       "display": true,
       "pointShape": "circle"
@@ -2434,7 +2454,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.5492668909755776,
-      "cost": 5466.2136358,
+      "cost": 6597.556282,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2451,7 +2471,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.40122897675400504,
-      "cost": 7326.4015019,
+      "cost": 8884.875094,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2468,7 +2488,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.31106769205634743,
-      "cost": 8566.1911515,
+      "cost": 10491.19727,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2485,7 +2505,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.22051606320371117,
-      "cost": 7949.0243403,
+      "cost": 9573.919014,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2502,7 +2522,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.08167696285954355,
-      "cost": 6392.8520165,
+      "cost": 7824.26502,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2519,7 +2539,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.9820880465421105,
-      "cost": 1494.1886092000002,
+      "cost": 4565.144572,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2536,7 +2556,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.973711845954669,
-      "cost": 1486.5812256000002,
+      "cost": 4722.59962,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2553,7 +2573,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.9006104570787179,
-      "cost": 1747.7058142000003,
+      "cost": 5676.206808,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2570,7 +2590,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.8475988070307785,
-      "cost": 2189.6401962000004,
+      "cost": 6999.290776,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"
@@ -2587,7 +2607,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.5441425541900783,
-      "cost": 2182.4362217000003,
+      "cost": 7721.01974,
       "resultsUrl": "/results/openai-gpt-6-2-sol",
       "display": true,
       "pointShape": "circle"

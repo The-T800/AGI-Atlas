@@ -1,7 +1,7 @@
 source_id: epoch-benchmarks
 source_url: https://epoch.ai/data/benchmark_data.zip
-source_sha256: 7649bd83b9636d133272c1f3bf08b9879725e7d295b426b8e52473b59970637d
-observed_on: '2026-11-30'
+source_sha256: 919bb5633df2849c2f3c74bfee49465d6b1ce8e9a38bc287ce68e99f1808b17d
+observed_on: '2026-12-07'
 source_file: benchmark_data.zip/model_metadata.csv
 license: CC-BY 4.0（压缩包 README）
 notes: name 为 Epoch 的 model_group；release_date 为模型发布日期，不是评测日期；源表未给出日期或同组版本日期不一致时为
@@ -12,6 +12,11 @@ models:
   release_date: '2026-05-08'
   model_versions:
   - gdm-ai-co-mathematician
+- name: Amazon Ergo
+  organization: Amazon
+  release_date: '2026-12-01'
+  model_versions:
+  - Ergo
 - name: Amazon Nova Lite
   organization: Amazon
   release_date: '2024-12-03'
@@ -725,6 +730,15 @@ models:
   release_date: '2023-04-11'
   model_versions:
   - dolly-v2-12b
+- name: Doubao Seed 1.8
+  organization: ByteDance
+  release_date: '2025-12-18'
+  model_versions:
+  - seed-1.8_high
+  - seed-1.8_low
+  - seed-1.8_medium
+  - seed-1.8_minimal
+  - seed-1.8_unknown
 - name: Doubao Seed 2.0 Lite (Apr 2026)
   organization: ByteDance
   release_date: '2026-04-28'
@@ -830,6 +844,16 @@ models:
   release_date: '2023-04-24'
   model_versions:
   - falcon-7b
+- name: Flint
+  organization: Recursive
+  release_date: '2026-10-21'
+  model_versions:
+  - flint
+- name: Flint (Q4_1 GGUF)
+  organization: Recursive
+  release_date: '2026-10-21'
+  model_versions:
+  - flint-int4-gguf
 - name: GLM-4
   organization: Z.ai (Zhipu AI)
   release_date: '2024-01-17'
@@ -912,6 +936,14 @@ models:
   - glm-5.3-flash_low
   - glm-5.3-flash_max
   - glm-5.3-flash_unknown
+- name: GLM-5.4
+  organization: Z.ai (Zhipu AI)
+  release_date: '2026-11-23'
+  model_versions:
+  - glm-5.4_high
+  - glm-5.4_low
+  - glm-5.4_max
+  - glm-5.4_unknown
 - name: GLM-Z1-Rumination-32B-0414
   organization: Tsinghua University
   release_date: '2025-04-14'

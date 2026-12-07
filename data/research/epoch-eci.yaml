@@ -1,9 +1,9 @@
 source_id: epoch-eci
 source_url: https://epoch.ai/data/eci_scores.csv
-source_sha256: 546857104147de425a2027b8e719f7ba4c8c20cb2667c25c419ddbb2fc176982
-observed_on: '2026-11-30'
+source_sha256: cce4d3b2a28fec971ec19fee4f910560a493436b21175869f0f1a460c34e89b8
+observed_on: '2026-12-07'
 method_source: https://epoch.ai/eci
-method_source_sha256: 3fb7d88e0dbc161abdf7e649a7b4b5a72ba64f246b709520b71f775ea2b7948c
+method_source_sha256: 56734c117ad535fb3cf803ee88272c10783111c92d3b15ff51a9dce6bff9f086
 license: CC-BY 4.0
 notes: ECI（Epoch Capabilities Index）是 Epoch AI 以项目反应理论（IRT）类方法、从多个基准成绩联合拟合的相对能力指数；刻度任意，标定为
   Claude 3.5 Sonnet=130、GPT-5=150，无上限，与基准准确率非线性，只适合模型间比较，不是 AGI 完成百分比。eci_ci_low/eci_ci_high
@@ -13,593 +13,584 @@ models:
   organization: Anthropic
   country: United States of America
   release_date: '2026-11-09'
-  eci: 173.16
-  eci_ci_low: 169.73
-  eci_ci_high: 176.88
+  eci: 172.87
+  eci_ci_low: 169.46
+  eci_ci_high: 176.52
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 4 Neon
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-11-18'
-  eci: 171.79
-  eci_ci_low: 168.42
-  eci_ci_high: 175.65
+  eci: 171.58
+  eci_ci_low: 168.27
+  eci_ci_high: 175.32
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-6.2 Astra
   organization: OpenAI
   country: United States of America
   release_date: '2026-11-17'
-  eci: 171.64
-  eci_ci_low: 168.26
-  eci_ci_high: 175.45
+  eci: 171.38
+  eci_ci_low: 168.13
+  eci_ci_high: 174.92
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 4 Carbon
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-11-10'
-  eci: 169.1
-  eci_ci_low: 166.14
-  eci_ci_high: 172.48
+  eci: 168.89
+  eci_ci_low: 166.0
+  eci_ci_high: 172.1
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-6 Astra
   organization: OpenAI
   country: United States of America
   release_date: '2026-09-03'
-  eci: 169.09
-  eci_ci_low: 166.22
-  eci_ci_high: 172.36
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Claude Opus 5.5
-  organization: Anthropic
-  country: United States of America
-  release_date: '2026-09-22'
-  eci: 168.51
-  eci_ci_low: 165.72
-  eci_ci_high: 171.64
+  eci: 168.87
+  eci_ci_low: 166.01
+  eci_ci_high: 171.94
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-6.1 Sol
   organization: OpenAI
   country: United States of America
   release_date: '2026-09-29'
-  eci: 168.49
-  eci_ci_low: 165.62
-  eci_ci_high: 171.66
+  eci: 168.29
+  eci_ci_low: 165.52
+  eci_ci_high: 171.41
   model_accessibility: API access
   accessibility_group: Closed weights
-- name: GPT-6.1 Terra
-  organization: OpenAI
-  country: United States of America
-  release_date: '2026-10-26'
-  eci: 167.35
-  eci_ci_low: 164.52
-  eci_ci_high: 170.48
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Claude Fable 5.1
+- name: Claude Opus 5.5
   organization: Anthropic
-  country: United States of America
-  release_date: '2026-09-01'
-  eci: 166.94
-  eci_ci_low: 164.28
-  eci_ci_high: 169.86
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Gemini 4 Hydrogen
-  organization: Google DeepMind
-  country: United States of America
-  release_date: '2026-11-12'
-  eci: 166.53
-  eci_ci_low: 163.74
-  eci_ci_high: 169.59
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Gemini 4 Argon
-  organization: Google DeepMind
-  country: United States of America
-  release_date: '2026-10-13'
-  eci: 166.52
-  eci_ci_low: 163.83
-  eci_ci_high: 169.5
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Claude Sonnet 5.5
-  organization: Anthropic
-  country: United States of America
-  release_date: '2026-09-28'
-  eci: 166.43
-  eci_ci_low: 163.8
-  eci_ci_high: 169.41
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Claude Opus 5
-  organization: Anthropic
-  country: United States of America
-  release_date: '2026-07-24'
-  eci: 164.63
-  eci_ci_low: 162.16
-  eci_ci_high: 167.33
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Claude Fable 5
-  organization: Anthropic
-  country: United States of America
-  release_date: '2026-06-09'
-  eci: 164.12
-  eci_ci_low: 161.77
-  eci_ci_high: 166.72
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: GPT-6 Sol
-  organization: OpenAI
   country: United States of America
   release_date: '2026-09-22'
-  eci: 163.69
-  eci_ci_low: 161.3
-  eci_ci_high: 166.27
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: GPT-5.6 Sol
-  organization: OpenAI
-  country: United States of America
-  release_date: '2026-07-09'
-  eci: 162.97
-  eci_ci_low: 160.66
-  eci_ci_high: 165.54
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: GPT-5.5 Pro
-  organization: OpenAI
-  country: United States of America
-  release_date: '2026-04-23'
-  eci: 162.78
-  eci_ci_low: 160.16
-  eci_ci_high: 165.71
+  eci: 168.27
+  eci_ci_low: 165.47
+  eci_ci_high: 171.32
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-6.2 Sol
   organization: OpenAI
   country: United States of America
   release_date: '2026-11-17'
-  eci: 162.63
-  eci_ci_low: 159.55
-  eci_ci_high: 165.99
+  eci: 168.08
+  eci_ci_low: 165.13
+  eci_ci_high: 171.37
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: GPT-6.1 Terra
+  organization: OpenAI
+  country: United States of America
+  release_date: '2026-10-26'
+  eci: 167.13
+  eci_ci_low: 164.32
+  eci_ci_high: 170.17
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Claude Fable 5.1
+  organization: Anthropic
+  country: United States of America
+  release_date: '2026-09-01'
+  eci: 166.71
+  eci_ci_low: 164.08
+  eci_ci_high: 169.58
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Gemini 4 Hydrogen
+  organization: Google DeepMind
+  country: United States of America
+  release_date: '2026-11-12'
+  eci: 166.29
+  eci_ci_low: 163.51
+  eci_ci_high: 169.3
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Gemini 4 Argon
+  organization: Google DeepMind
+  country: United States of America
+  release_date: '2026-10-13'
+  eci: 166.28
+  eci_ci_low: 163.65
+  eci_ci_high: 169.09
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Claude Sonnet 5.5
+  organization: Anthropic
+  country: United States of America
+  release_date: '2026-09-28'
+  eci: 166.15
+  eci_ci_low: 163.56
+  eci_ci_high: 168.93
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Claude Opus 5
+  organization: Anthropic
+  country: United States of America
+  release_date: '2026-07-24'
+  eci: 164.41
+  eci_ci_low: 161.98
+  eci_ci_high: 167.07
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Claude Fable 5
+  organization: Anthropic
+  country: United States of America
+  release_date: '2026-06-09'
+  eci: 163.93
+  eci_ci_low: 161.53
+  eci_ci_high: 166.54
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: GPT-6 Sol
+  organization: OpenAI
+  country: United States of America
+  release_date: '2026-09-22'
+  eci: 163.54
+  eci_ci_low: 161.22
+  eci_ci_high: 166.11
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: GPT-5.6 Sol
+  organization: OpenAI
+  country: United States of America
+  release_date: '2026-07-09'
+  eci: 162.79
+  eci_ci_low: 160.51
+  eci_ci_high: 165.26
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: GPT-5.5 Pro
+  organization: OpenAI
+  country: United States of America
+  release_date: '2026-04-23'
+  eci: 162.69
+  eci_ci_low: 160.06
+  eci_ci_high: 165.56
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Muse Wonder
   organization: Meta AI
   country: United States of America
   release_date: '2026-10-12'
-  eci: 161.84
-  eci_ci_low: 159.56
-  eci_ci_high: 164.37
+  eci: 161.66
+  eci_ci_low: 159.46
+  eci_ci_high: 164.12
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Kimi K3.1 Pro
   organization: Moonshot
   country: China
   release_date: '2026-10-23'
-  eci: 161.11
-  eci_ci_low: 158.88
-  eci_ci_high: 163.52
+  eci: 160.92
+  eci_ci_low: 158.72
+  eci_ci_high: 163.31
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: GPT-5.6 Terra
   organization: OpenAI
   country: United States of America
   release_date: '2026-07-09'
-  eci: 160.74
-  eci_ci_low: 158.57
-  eci_ci_high: 163.15
+  eci: 160.62
+  eci_ci_low: 158.37
+  eci_ci_high: 163.06
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-5.4 Pro
   organization: OpenAI
   country: United States of America
   release_date: '2026-03-05'
-  eci: 160.3
-  eci_ci_low: 157.95
-  eci_ci_high: 162.91
+  eci: 160.19
+  eci_ci_low: 157.76
+  eci_ci_high: 162.9
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude Haiku 5.5
   organization: Anthropic
   country: United States of America
   release_date: '2026-10-07'
-  eci: 160.19
-  eci_ci_low: 158.11
-  eci_ci_high: 162.53
+  eci: 160.08
+  eci_ci_low: 157.93
+  eci_ci_high: 162.45
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-5.5
   organization: OpenAI
   country: United States of America
   release_date: '2026-04-23'
-  eci: 160.19
-  eci_ci_low: 158.17
-  eci_ci_high: 162.41
+  eci: 160.05
+  eci_ci_low: 158.01
+  eci_ci_high: 162.29
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen4-Max
   organization: Alibaba
   country: China
   release_date: '2026-11-16'
-  eci: 159.97
-  eci_ci_low: 157.73
-  eci_ci_high: 162.44
+  eci: 159.8
+  eci_ci_low: 157.54
+  eci_ci_high: 162.25
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude Opus 4.8
   organization: Anthropic
   country: United States of America
   release_date: '2026-05-28'
-  eci: 159.87
-  eci_ci_low: 157.83
-  eci_ci_high: 162.1
+  eci: 159.71
+  eci_ci_low: 157.7
+  eci_ci_high: 161.98
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek V4.1 Flash 1017
   organization: DeepSeek
   country: China
   release_date: '2026-10-17'
-  eci: 159.39
-  eci_ci_low: 157.16
-  eci_ci_high: 161.82
+  eci: 159.23
+  eci_ci_low: 157.07
+  eci_ci_high: 161.6
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Gemini 3.8 Flash
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-09-02'
-  eci: 158.8
-  eci_ci_low: 156.85
-  eci_ci_high: 160.97
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Muse Ember
-  organization: Meta AI
-  country: United States of America
-  release_date: '2026-11-09'
-  eci: 158.7
-  eci_ci_low: 156.01
-  eci_ci_high: 161.48
+  eci: 158.6
+  eci_ci_low: 156.56
+  eci_ci_high: 160.85
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Kimi K3
   organization: Moonshot
   country: China
   release_date: '2026-07-16'
-  eci: 158.55
-  eci_ci_low: 156.6
-  eci_ci_high: 160.68
+  eci: 158.37
+  eci_ci_low: 156.41
+  eci_ci_high: 160.48
   model_accessibility: Open weights (non-commercial)
   accessibility_group: Open weights
 - name: Gemini 3.7 Flash
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-08-13'
-  eci: 158.39
-  eci_ci_low: 156.42
-  eci_ci_high: 160.51
+  eci: 158.21
+  eci_ci_low: 156.25
+  eci_ci_high: 160.32
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Muse Ember
+  organization: Meta AI
+  country: United States of America
+  release_date: '2026-11-09'
+  eci: 158.14
+  eci_ci_low: 155.88
+  eci_ci_high: 160.53
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Muse Spark 1.3
   organization: Meta AI
   country: United States of America
   release_date: '2026-09-02'
-  eci: 158.2
-  eci_ci_low: 156.11
-  eci_ci_high: 160.47
+  eci: 158.05
+  eci_ci_low: 156.02
+  eci_ci_high: 160.26
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-5.4
   organization: OpenAI
   country: United States of America
   release_date: '2026-03-05'
-  eci: 157.88
-  eci_ci_low: 156.03
-  eci_ci_high: 159.96
+  eci: 157.77
+  eci_ci_low: 155.93
+  eci_ci_high: 159.79
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Grok 4.6
   organization: xAI
   country: United States of America
   release_date: '2026-08-12'
-  eci: 157.75
-  eci_ci_low: 155.81
-  eci_ci_high: 159.82
+  eci: 157.63
+  eci_ci_low: 155.69
+  eci_ci_high: 159.75
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen 3.8 Max
   organization: Alibaba
   country: China
   release_date: '2026-08-02'
-  eci: 157.55
-  eci_ci_low: 155.51
-  eci_ci_high: 159.78
+  eci: 157.45
+  eci_ci_low: 155.42
+  eci_ci_high: 159.64
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude Opus 4.7
   organization: Anthropic
   country: United States of America
   release_date: '2026-04-16'
-  eci: 157.48
-  eci_ci_low: 155.65
-  eci_ci_high: 159.46
+  eci: 157.34
+  eci_ci_low: 155.5
+  eci_ci_high: 159.35
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-5.2 Pro
   organization: OpenAI
   country: United States of America
   release_date: '2025-12-11'
-  eci: 157.36
-  eci_ci_low: 155.12
-  eci_ci_high: 159.9
+  eci: 157.33
+  eci_ci_low: 155.02
+  eci_ci_high: 159.87
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GLM-5.3
   organization: Z.ai (Zhipu AI)
   country: China
   release_date: '2026-08-14'
-  eci: 157.03
-  eci_ci_low: 154.95
-  eci_ci_high: 159.3
+  eci: 156.87
+  eci_ci_low: 154.75
+  eci_ci_high: 159.11
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: DeepSeek V4.1 Flash
   organization: DeepSeek
   country: China
   release_date: '2026-09-09'
-  eci: 156.98
-  eci_ci_low: 155.05
-  eci_ci_high: 159.13
+  eci: 156.86
+  eci_ci_low: 155.0
+  eci_ci_high: 158.87
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Claude Sonnet 5
   organization: Anthropic
   country: United States of America
   release_date: '2026-06-30'
-  eci: 156.87
-  eci_ci_low: 154.82
-  eci_ci_high: 159.04
+  eci: 156.75
+  eci_ci_low: 154.74
+  eci_ci_high: 158.91
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-5.6 Luna
   organization: OpenAI
   country: United States of America
   release_date: '2026-07-09'
-  eci: 156.73
-  eci_ci_low: 154.86
-  eci_ci_high: 158.69
+  eci: 156.68
+  eci_ci_low: 154.87
+  eci_ci_high: 158.64
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-6 Luna
   organization: OpenAI
   country: United States of America
   release_date: '2026-09-22'
-  eci: 156.4
-  eci_ci_low: 154.56
-  eci_ci_high: 158.35
+  eci: 156.36
+  eci_ci_low: 154.49
+  eci_ci_high: 158.4
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Grok 4.7
   organization: xAI
   country: United States of America
   release_date: '2026-09-21'
-  eci: 156.38
-  eci_ci_low: 154.49
-  eci_ci_high: 158.39
+  eci: 156.21
+  eci_ci_low: 154.39
+  eci_ci_high: 158.24
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude Opus 4.6
   organization: Anthropic
   country: United States of America
   release_date: '2026-02-05'
-  eci: 156.34
-  eci_ci_low: 154.63
-  eci_ci_high: 158.19
+  eci: 156.21
+  eci_ci_low: 154.43
+  eci_ci_high: 158.1
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 3.1 Pro
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-02-19'
-  eci: 156.26
-  eci_ci_low: 154.53
-  eci_ci_high: 158.13
+  eci: 156.11
+  eci_ci_low: 154.4
+  eci_ci_high: 157.94
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek V4 Pro 0813
   organization: DeepSeek
   country: China
   release_date: '2026-08-13'
-  eci: 155.98
-  eci_ci_low: 154.1
-  eci_ci_high: 158.0
+  eci: 155.85
+  eci_ci_low: 154.01
+  eci_ci_high: 157.81
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen3.8 Max (0902)
   organization: Alibaba
   country: China
   release_date: '2026-09-01'
-  eci: 155.95
-  eci_ci_low: 153.86
-  eci_ci_high: 158.15
+  eci: 155.84
+  eci_ci_low: 153.76
+  eci_ci_high: 158.1
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Muse Spark Open
   organization: Meta AI
   country: United States of America
   release_date: '2026-10-15'
-  eci: 155.47
-  eci_ci_low: 153.42
-  eci_ci_high: 157.63
+  eci: 155.42
+  eci_ci_low: 153.34
+  eci_ci_high: 157.64
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Gemini 3.5 Flash
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-05-19'
-  eci: 155.45
-  eci_ci_low: 153.67
-  eci_ci_high: 157.34
+  eci: 155.32
+  eci_ci_low: 153.49
+  eci_ci_high: 157.25
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 3.6 Flash
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-07-21'
-  eci: 155.25
-  eci_ci_low: 153.42
-  eci_ci_high: 157.23
+  eci: 155.14
+  eci_ci_low: 153.3
+  eci_ci_high: 157.1
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Grok 4.5
   organization: xAI
   country: United States of America
   release_date: '2026-07-08'
-  eci: 154.97
-  eci_ci_low: 153.21
-  eci_ci_high: 156.86
+  eci: 154.88
+  eci_ci_low: 153.11
+  eci_ci_high: 156.83
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Muse Spark 1.2
   organization: Meta AI
   country: United States of America
   release_date: '2026-08-05'
-  eci: 154.97
-  eci_ci_low: 152.71
-  eci_ci_high: 157.33
+  eci: 154.84
+  eci_ci_low: 152.48
+  eci_ci_high: 157.32
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Muse Spark 1.1
   organization: Meta AI
   country: United States of America
   release_date: '2026-07-09'
-  eci: 154.86
-  eci_ci_low: 152.26
-  eci_ci_high: 157.6
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Qwen3.7-Max
-  organization: Alibaba
-  country: China
-  release_date: '2026-05-19'
-  eci: 154.64
-  eci_ci_low: 152.69
-  eci_ci_high: 156.72
+  eci: 154.8
+  eci_ci_low: 152.25
+  eci_ci_high: 157.55
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Mistral Large 4
   organization: Mistral AI
   country: France
   release_date: '2026-10-29'
-  eci: 154.6
-  eci_ci_low: 151.88
-  eci_ci_high: 157.42
+  eci: 154.48
+  eci_ci_low: 151.82
+  eci_ci_high: 157.18
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: GPT-5.2
   organization: OpenAI
   country: United States of America
   release_date: '2025-12-11'
-  eci: 154.52
-  eci_ci_low: 152.91
-  eci_ci_high: 156.19
+  eci: 154.46
+  eci_ci_low: 152.85
+  eci_ci_high: 156.22
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Qwen3.7-Max
+  organization: Alibaba
+  country: China
+  release_date: '2026-05-19'
+  eci: 154.39
+  eci_ci_low: 152.41
+  eci_ci_high: 156.41
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek V4 Flash 0731
   organization: DeepSeek
   country: China
   release_date: '2026-07-31'
-  eci: 154.45
-  eci_ci_low: 152.54
-  eci_ci_high: 156.51
+  eci: 154.34
+  eci_ci_low: 152.5
+  eci_ci_high: 156.33
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GLM-5.3-Flash
   organization: Z.ai (Zhipu AI)
   country: China
   release_date: '2026-08-20'
-  eci: 153.76
-  eci_ci_low: 152.01
-  eci_ci_high: 155.6
+  eci: 153.58
+  eci_ci_low: 151.79
+  eci_ci_high: 155.48
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Muse Spark
   organization: Meta AI
   country: United States of America
   release_date: '2026-04-08'
-  eci: 153.16
-  eci_ci_low: 150.96
-  eci_ci_high: 155.42
+  eci: 153.05
+  eci_ci_low: 150.91
+  eci_ci_high: 155.2
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GLM-5.2
   organization: Z.ai (Zhipu AI)
   country: China
   release_date: '2026-06-16'
-  eci: 153.05
-  eci_ci_low: 151.4
-  eci_ci_high: 154.83
+  eci: 153.02
+  eci_ci_low: 151.34
+  eci_ci_high: 154.82
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Gemini 3 Pro
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-11-18'
-  eci: 153.03
-  eci_ci_low: 151.46
-  eci_ci_high: 154.65
+  eci: 152.99
+  eci_ci_low: 151.36
+  eci_ci_high: 154.7
   model_accessibility: API access
   accessibility_group: Closed weights
-- name: Inkling 2 Mini
-  organization: Thinking Machines
-  country: United States of America
-  release_date: '2026-11-20'
-  eci: 153.0
-  eci_ci_low: 150.78
-  eci_ci_high: 155.32
-  model_accessibility: Open weights (unrestricted)
-  accessibility_group: Open weights
 - name: Claude Sonnet 4.6
   organization: Anthropic
   country: United States of America
   release_date: '2026-02-17'
-  eci: 152.88
-  eci_ci_low: 151.22
-  eci_ci_high: 154.65
+  eci: 152.74
+  eci_ci_low: 151.05
+  eci_ci_high: 154.49
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Mistral Large 4 Preview
   organization: Mistral AI
   country: France
   release_date: '2026-10-06'
-  eci: 152.78
-  eci_ci_low: 150.93
-  eci_ci_high: 154.73
+  eci: 152.72
+  eci_ci_low: 150.92
+  eci_ci_high: 154.66
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Qwen 3.8 27B
   organization: Alibaba
   country: China
   release_date: '2026-08-14'
-  eci: 152.69
-  eci_ci_low: 150.72
-  eci_ci_high: 154.76
+  eci: 152.56
+  eci_ci_low: 150.58
+  eci_ci_high: 154.68
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Gemini 3 Flash
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-12-17'
-  eci: 152.37
-  eci_ci_low: 150.8
+  eci: 152.31
+  eci_ci_low: 150.71
   eci_ci_high: 153.95
   model_accessibility: API access
   accessibility_group: Closed weights
@@ -607,90 +598,99 @@ models:
   organization: xAI
   country: United States of America
   release_date: '2026-02-17'
-  eci: 152.34
-  eci_ci_low: 150.64
-  eci_ci_high: 154.09
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: Claude Opus 4.5
-  organization: Anthropic
-  country: United States of America
-  release_date: '2025-11-24'
-  eci: 151.84
-  eci_ci_low: 150.36
-  eci_ci_high: 153.38
+  eci: 152.2
+  eci_ci_low: 150.48
+  eci_ci_high: 154.04
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Kimi K2.6
   organization: Moonshot
   country: China
   release_date: '2026-04-20'
-  eci: 151.74
-  eci_ci_low: 150.01
-  eci_ci_high: 153.54
+  eci: 151.72
+  eci_ci_low: 149.97
+  eci_ci_high: 153.55
+  model_accessibility: Open weights (unrestricted)
+  accessibility_group: Open weights
+- name: Claude Opus 4.5
+  organization: Anthropic
+  country: United States of America
+  release_date: '2025-11-24'
+  eci: 151.7
+  eci_ci_low: 150.16
+  eci_ci_high: 153.36
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Inkling 2 Mini
+  organization: Thinking Machines
+  country: United States of America
+  release_date: '2026-11-20'
+  eci: 151.67
+  eci_ci_low: 149.82
+  eci_ci_high: 153.63
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-5 Pro
   organization: OpenAI
   country: United States of America
   release_date: '2025-10-07'
-  eci: 151.29
-  eci_ci_low: 149.38
-  eci_ci_high: 153.29
+  eci: 151.33
+  eci_ci_low: 149.46
+  eci_ci_high: 153.31
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Kimi K2.7 Code
   organization: Moonshot
   country: China
   release_date: '2026-06-12'
-  eci: 151.13
-  eci_ci_low: 149.19
-  eci_ci_high: 153.15
+  eci: 151.11
+  eci_ci_low: 149.09
+  eci_ci_high: 153.13
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-5.1
   organization: OpenAI
   country: United States of America
   release_date: '2025-11-13'
-  eci: 150.96
-  eci_ci_low: 149.44
-  eci_ci_high: 152.62
+  eci: 150.91
+  eci_ci_low: 149.39
+  eci_ci_high: 152.49
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Beam 1.0
   organization: Reflection
   country: United States of America
   release_date: '2026-10-05'
-  eci: 150.85
-  eci_ci_low: 148.67
-  eci_ci_high: 153.06
+  eci: 150.8
+  eci_ci_low: 148.58
+  eci_ci_high: 153.04
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Inkling-Small
   organization: Thinking Machines
   country: United States of America
   release_date: '2026-07-15'
-  eci: 150.84
-  eci_ci_low: 149.13
-  eci_ci_high: 152.61
+  eci: 150.72
+  eci_ci_low: 148.98
+  eci_ci_high: 152.55
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GLM-5.1
   organization: Z.ai (Zhipu AI)
   country: China
   release_date: '2026-04-07'
-  eci: 150.71
-  eci_ci_low: 148.73
-  eci_ci_high: 152.7
+  eci: 150.63
+  eci_ci_low: 148.59
+  eci_ci_high: 152.65
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: DeepSeek-V4-Pro
   organization: DeepSeek
   country: China
   release_date: '2026-04-24'
-  eci: 150.22
-  eci_ci_low: 148.59
-  eci_ci_high: 151.96
+  eci: 150.15
+  eci_ci_low: 148.45
+  eci_ci_high: 152.01
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-5
@@ -706,71 +706,71 @@ models:
   organization: xAI
   country: United States of America
   release_date: '2026-04-17'
-  eci: 149.95
-  eci_ci_low: 148.08
-  eci_ci_high: 151.9
+  eci: 149.93
+  eci_ci_low: 148.04
+  eci_ci_high: 151.88
   model_accessibility: Hosted access (no API)
   accessibility_group: Closed weights
 - name: Qwen 3.6 Max (Preview)
   organization: Alibaba
   country: China
   release_date: '2026-04-20'
-  eci: 149.88
-  eci_ci_low: 147.86
-  eci_ci_high: 151.99
+  eci: 149.79
+  eci_ci_low: 147.81
+  eci_ci_high: 151.91
   model_accessibility: Unknown
   accessibility_group: Other
 - name: GPT-5.4 Mini
   organization: OpenAI
   country: United States of America
   release_date: '2026-03-17'
-  eci: 149.38
-  eci_ci_low: 147.75
-  eci_ci_high: 151.03
+  eci: 149.36
+  eci_ci_low: 147.73
+  eci_ci_high: 151.06
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen 3.6 Plus
   organization: Alibaba
   country: China
   release_date: '2026-03-31'
-  eci: 148.88
+  eci: 148.9
   eci_ci_low: 146.86
-  eci_ci_high: 150.89
+  eci_ci_high: 150.91
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Kimi K2.5
   organization: Moonshot
   country: China
   release_date: '2026-01-27'
-  eci: 148.79
-  eci_ci_low: 147.32
-  eci_ci_high: 150.3
+  eci: 148.77
+  eci_ci_low: 147.23
+  eci_ci_high: 150.39
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Inkling
   organization: Thinking Machines
   country: United States of America
   release_date: '2026-07-15'
-  eci: 148.44
-  eci_ci_low: 146.93
-  eci_ci_high: 150.04
+  eci: 148.35
+  eci_ci_low: 146.75
+  eci_ci_high: 149.95
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen3.7-Plus
   organization: Alibaba
   country: China
   release_date: '2026-06-02'
-  eci: 147.96
-  eci_ci_low: 145.95
-  eci_ci_high: 149.99
+  eci: 147.9
+  eci_ci_low: 145.88
+  eci_ci_high: 149.93
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen3.5 397B-A17B
   organization: Alibaba
   country: China
   release_date: '2026-02-13'
-  eci: 147.92
-  eci_ci_low: 145.8
+  eci: 147.88
+  eci_ci_low: 145.73
   eci_ci_high: 150.03
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
@@ -778,35 +778,35 @@ models:
   organization: MiniMax
   country: China
   release_date: '2026-06-01'
-  eci: 147.82
-  eci_ci_low: 145.68
-  eci_ci_high: 149.94
+  eci: 147.81
+  eci_ci_low: 145.76
+  eci_ci_high: 149.97
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Claude Sonnet 4.5
   organization: Anthropic
   country: United States of America
   release_date: '2025-09-29'
-  eci: 147.59
-  eci_ci_low: 146.19
-  eci_ci_high: 149.0
+  eci: 147.53
+  eci_ci_low: 146.03
+  eci_ci_high: 149.04
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: o3-pro
   organization: OpenAI
   country: United States of America
   release_date: '2025-06-10'
-  eci: 147.46
-  eci_ci_low: 145.65
-  eci_ci_high: 149.21
+  eci: 147.43
+  eci_ci_low: 145.58
+  eci_ci_high: 149.35
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen 3.5 Plus (hosted 397B-A17B)
   organization: Alibaba
   country: China
   release_date: '2026-02-16'
-  eci: 147.29
-  eci_ci_low: 145.39
+  eci: 147.24
+  eci_ci_low: 145.3
   eci_ci_high: 149.16
   model_accessibility: Unknown
   accessibility_group: Other
@@ -814,207 +814,216 @@ models:
   organization: OpenAI
   country: United States of America
   release_date: '2025-04-16'
-  eci: 147.06
-  eci_ci_low: 145.64
-  eci_ci_high: 148.53
+  eci: 147.03
+  eci_ci_low: 145.53
+  eci_ci_high: 148.52
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Nemotron 3 Ultra
   organization: Nvidia
   country: United States of America
   release_date: '2026-06-04'
-  eci: 147.0
-  eci_ci_low: 144.9
-  eci_ci_high: 149.11
+  eci: 146.97
+  eci_ci_low: 144.93
+  eci_ci_high: 149.02
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Grok 4
   organization: xAI
   country: United States of America
   release_date: '2025-07-09'
-  eci: 146.97
-  eci_ci_low: 145.47
-  eci_ci_high: 148.49
+  eci: 146.89
+  eci_ci_low: 145.46
+  eci_ci_high: 148.34
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek-V4-Flash
   organization: DeepSeek
   country: China
   release_date: '2026-04-24'
-  eci: 146.83
-  eci_ci_low: 143.48
-  eci_ci_high: 150.16
+  eci: 146.87
+  eci_ci_low: 143.51
+  eci_ci_high: 150.19
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen3.6 27B
   organization: Alibaba
   country: China
   release_date: '2026-04-22'
-  eci: 146.75
+  eci: 146.77
   eci_ci_low: 144.64
-  eci_ci_high: 148.87
+  eci_ci_high: 148.95
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GLM-5
   organization: Z.ai (Zhipu AI)
   country: China
   release_date: '2026-02-11'
-  eci: 146.49
-  eci_ci_low: 144.93
-  eci_ci_high: 148.04
+  eci: 146.45
+  eci_ci_low: 144.81
+  eci_ci_high: 148.07
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-5.4 Nano
   organization: OpenAI
   country: United States of America
   release_date: '2026-03-17'
-  eci: 146.38
-  eci_ci_low: 144.75
-  eci_ci_high: 147.93
+  eci: 146.39
+  eci_ci_low: 144.71
+  eci_ci_high: 148.1
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek-V3.2
   organization: DeepSeek
   country: China
   release_date: '2025-12-01'
-  eci: 146.24
-  eci_ci_low: 144.74
-  eci_ci_high: 147.68
+  eci: 146.21
+  eci_ci_low: 144.71
+  eci_ci_high: 147.69
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-5 mini
   organization: OpenAI
   country: United States of America
   release_date: '2025-08-07'
-  eci: 146.06
-  eci_ci_low: 144.53
-  eci_ci_high: 147.58
+  eci: 146.04
+  eci_ci_low: 144.48
+  eci_ci_high: 147.6
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 3.5 Flash-Lite
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-07-21'
-  eci: 145.63
-  eci_ci_low: 143.97
-  eci_ci_high: 147.26
+  eci: 145.58
+  eci_ci_low: 143.99
+  eci_ci_high: 147.18
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: Doubao Seed 1.8
+  organization: ByteDance
+  country: China
+  release_date: '2025-12-18'
+  eci: 145.54
+  eci_ci_low: 142.57
+  eci_ci_high: 148.66
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Kimi K2 Thinking
   organization: Moonshot
   country: China
   release_date: '2025-11-06'
-  eci: 145.47
-  eci_ci_low: 143.69
-  eci_ci_high: 147.25
+  eci: 145.44
+  eci_ci_low: 143.6
+  eci_ci_high: 147.27
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: o4-mini
   organization: OpenAI
   country: United States of America
   release_date: '2025-04-16'
-  eci: 145.28
-  eci_ci_low: 143.78
-  eci_ci_high: 146.77
+  eci: 145.24
+  eci_ci_low: 143.74
+  eci_ci_high: 146.68
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 3.1 Flash-Lite
   organization: Google
   country: United States of America
   release_date: '2026-03-03'
-  eci: 145.05
-  eci_ci_low: 142.88
-  eci_ci_high: 147.19
+  eci: 145.01
+  eci_ci_low: 142.9
+  eci_ci_high: 147.17
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 2.5 Pro (Jun 2025)
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-06-05'
-  eci: 144.88
-  eci_ci_low: 143.49
-  eci_ci_high: 146.22
+  eci: 144.86
+  eci_ci_low: 143.45
+  eci_ci_high: 146.23
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude Opus 4.1
   organization: Anthropic
   country: United States of America
   release_date: '2025-08-05'
-  eci: 144.75
-  eci_ci_low: 143.08
-  eci_ci_high: 146.46
+  eci: 144.7
+  eci_ci_low: 142.97
+  eci_ci_high: 146.44
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek-V3.2-Exp
   organization: DeepSeek
   country: China
   release_date: '2025-09-29'
-  eci: 144.42
-  eci_ci_low: 142.14
-  eci_ci_high: 146.77
+  eci: 144.4
+  eci_ci_low: 142.12
+  eci_ci_high: 146.79
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Grok 4 Fast
   organization: xAI
   country: United States of America
   release_date: '2025-09-19'
-  eci: 144.32
-  eci_ci_low: 142.21
-  eci_ci_high: 146.41
+  eci: 144.28
+  eci_ci_low: 142.18
+  eci_ci_high: 146.33
   model_accessibility: API access
   accessibility_group: Closed weights
-- name: Gemma 4 31B IT
-  organization: Google DeepMind
-  country: United States of America
-  release_date: '2026-04-02'
-  eci: 144.2
-  eci_ci_low: 141.81
-  eci_ci_high: 146.67
-  model_accessibility: Open weights (restricted use)
-  accessibility_group: Open weights
 - name: Qwen 3.6 35B-A3B
   organization: Alibaba
   country: China
   release_date: '2026-04-14'
-  eci: 144.08
-  eci_ci_low: 142.24
-  eci_ci_high: 145.92
+  eci: 144.11
+  eci_ci_low: 142.21
+  eci_ci_high: 145.96
   model_accessibility: Open weights (unrestricted)
+  accessibility_group: Open weights
+- name: Gemma 4 31B IT
+  organization: Google DeepMind
+  country: United States of America
+  release_date: '2026-04-02'
+  eci: 144.09
+  eci_ci_low: 141.72
+  eci_ci_high: 146.55
+  model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Qwen3.5-35B-A3B
   organization: Alibaba
   country: China
   release_date: '2026-02-24'
-  eci: 144.06
-  eci_ci_low: 141.56
-  eci_ci_high: 146.7
+  eci: 143.99
+  eci_ci_low: 141.57
+  eci_ci_high: 146.52
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Gemini 2.5 Pro (Mar 2025)
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-03-31'
-  eci: 143.97
-  eci_ci_low: 142.03
-  eci_ci_high: 145.95
+  eci: 143.95
+  eci_ci_low: 141.97
+  eci_ci_high: 145.9
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen 3.5 Flash (hosted 35B-A3B)
   organization: Alibaba
   country: China
   release_date: '2026-02-25'
-  eci: 143.88
+  eci: 143.87
   eci_ci_low: 141.97
-  eci_ci_high: 145.81
+  eci_ci_high: 145.79
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Qwen 3.6 Flash
   organization: Alibaba
   country: China
   release_date: '2026-04-27'
-  eci: 143.81
-  eci_ci_low: 141.94
-  eci_ci_high: 145.72
+  eci: 143.79
+  eci_ci_low: 141.81
+  eci_ci_high: 145.74
   model_accessibility: Unknown
   accessibility_group: Other
 - name: GLM-4.7
@@ -1022,8 +1031,8 @@ models:
   country: China
   release_date: '2025-12-22'
   eci: 143.37
-  eci_ci_low: 141.49
-  eci_ci_high: 145.25
+  eci_ci_low: 141.44
+  eci_ci_high: 145.29
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen3-235B-A22B-Thinking (Jul 2025)
@@ -1031,106 +1040,106 @@ models:
   country: China
   release_date: '2025-07-25'
   eci: 143.27
-  eci_ci_low: 141.36
-  eci_ci_high: 145.15
+  eci_ci_low: 141.37
+  eci_ci_high: 145.13
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Claude Opus 4
   organization: Anthropic
   country: United States of America
   release_date: '2025-05-22'
-  eci: 142.86
-  eci_ci_low: 141.3
-  eci_ci_high: 144.39
+  eci: 142.76
+  eci_ci_low: 141.15
+  eci_ci_high: 144.36
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude Haiku 4.5
   organization: Anthropic
   country: United States of America
   release_date: '2025-10-15'
-  eci: 142.76
-  eci_ci_low: 141.07
-  eci_ci_high: 144.36
+  eci: 142.68
+  eci_ci_low: 140.97
+  eci_ci_high: 144.35
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen3-Max
   organization: Alibaba
   country: China
   release_date: '2025-09-24'
-  eci: 142.45
-  eci_ci_low: 140.37
-  eci_ci_high: 144.47
+  eci: 142.47
+  eci_ci_low: 140.55
+  eci_ci_high: 144.46
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 2.5 Flash (Sep 2025)
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-09-25'
-  eci: 141.93
-  eci_ci_low: 139.15
-  eci_ci_high: 144.61
+  eci: 141.89
+  eci_ci_low: 139.14
+  eci_ci_high: 144.52
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude Sonnet 4
   organization: Anthropic
   country: United States of America
   release_date: '2025-05-22'
-  eci: 141.87
-  eci_ci_low: 140.36
-  eci_ci_high: 143.39
+  eci: 141.82
+  eci_ci_low: 140.25
+  eci_ci_high: 143.28
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Mistral Medium 3.5
   organization: Mistral AI
   country: France
   release_date: '2026-04-28'
-  eci: 141.65
-  eci_ci_low: 138.47
-  eci_ci_high: 144.68
+  eci: 141.58
+  eci_ci_low: 138.35
+  eci_ci_high: 144.71
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Gemma 4 26B A4B
   organization: Google DeepMind
   country: United States of America
   release_date: '2026-04-02'
-  eci: 141.59
-  eci_ci_low: 139.12
-  eci_ci_high: 144.02
+  eci: 141.57
+  eci_ci_low: 139.15
+  eci_ci_high: 143.95
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Gemini 2.5 Flash (May 2025)
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-05-20'
-  eci: 141.58
-  eci_ci_low: 139.41
-  eci_ci_high: 143.66
+  eci: 141.51
+  eci_ci_low: 139.3
+  eci_ci_high: 143.51
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Kimi K2 (Jul 2025)
   organization: Moonshot
   country: China
   release_date: '2025-07-12'
-  eci: 141.23
-  eci_ci_low: 138.42
-  eci_ci_high: 143.82
+  eci: 141.2
+  eci_ci_low: 138.2
+  eci_ci_high: 143.91
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: o1
   organization: OpenAI
   country: United States of America
   release_date: '2024-12-17'
-  eci: 141.18
-  eci_ci_low: 139.53
-  eci_ci_high: 142.77
+  eci: 141.17
+  eci_ci_low: 139.55
+  eci_ci_high: 142.74
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude 3.7 Sonnet
   organization: Anthropic
   country: United States of America
   release_date: '2025-02-24'
-  eci: 141.02
-  eci_ci_low: 139.43
+  eci: 140.99
+  eci_ci_low: 139.4
   eci_ci_high: 142.56
   model_accessibility: API access
   accessibility_group: Closed weights
@@ -1138,107 +1147,107 @@ models:
   organization: DeepSeek
   country: China
   release_date: '2025-08-21'
-  eci: 140.88
-  eci_ci_low: 137.67
-  eci_ci_high: 144.04
+  eci: 140.83
+  eci_ci_low: 137.64
+  eci_ci_high: 144.07
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Gemini 2.5 Flash (Jun 2025)
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-06-17'
-  eci: 140.79
-  eci_ci_low: 138.29
-  eci_ci_high: 143.01
+  eci: 140.78
+  eci_ci_low: 138.39
+  eci_ci_high: 143.03
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 2.5 Flash (Apr 2025)
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-04-17'
-  eci: 140.74
-  eci_ci_low: 138.46
-  eci_ci_high: 142.95
+  eci: 140.7
+  eci_ci_low: 138.39
+  eci_ci_high: 142.88
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: o3-mini
+  organization: OpenAI
+  country: United States of America
+  release_date: '2025-01-31'
+  eci: 140.69
+  eci_ci_low: 138.99
+  eci_ci_high: 142.28
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek-R1 (May 2025)
   organization: DeepSeek
   country: China
   release_date: '2025-05-28'
-  eci: 140.7
-  eci_ci_low: 138.94
+  eci: 140.68
+  eci_ci_low: 138.91
   eci_ci_high: 142.43
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
-- name: o3-mini
-  organization: OpenAI
-  country: United States of America
-  release_date: '2025-01-31'
-  eci: 140.67
-  eci_ci_low: 138.97
-  eci_ci_high: 142.28
-  model_accessibility: API access
-  accessibility_group: Closed weights
 - name: Gemini 2.5 Pro (May 2025)
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-05-06'
-  eci: 140.64
-  eci_ci_low: 138.33
-  eci_ci_high: 142.96
+  eci: 140.6
+  eci_ci_low: 138.32
+  eci_ci_high: 142.9
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: gpt-oss-120b
   organization: OpenAI
   country: United States of America
   release_date: '2025-08-05'
-  eci: 140.22
-  eci_ci_low: 138.26
-  eci_ci_high: 142.01
+  eci: 140.26
+  eci_ci_low: 138.37
+  eci_ci_high: 142.1
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Grok-3 mini
   organization: xAI
   country: United States of America
   release_date: '2025-06-24'
-  eci: 139.86
-  eci_ci_low: 138.1
-  eci_ci_high: 141.57
+  eci: 139.89
+  eci_ci_low: 138.04
+  eci_ci_high: 141.63
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen3.5-9B
   organization: Alibaba
   country: China
   release_date: '2026-02-24'
-  eci: 139.51
-  eci_ci_low: 137.29
-  eci_ci_high: 141.71
+  eci: 139.52
+  eci_ci_low: 137.3
+  eci_ci_high: 141.69
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: GPT-5 nano
   organization: OpenAI
   country: United States of America
   release_date: '2025-08-07'
-  eci: 139.1
-  eci_ci_low: 137.16
-  eci_ci_high: 140.91
+  eci: 139.17
+  eci_ci_low: 137.2
+  eci_ci_high: 140.99
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek-R1
   organization: DeepSeek
   country: China
   release_date: '2025-01-20'
-  eci: 138.56
-  eci_ci_low: 136.7
-  eci_ci_high: 140.31
+  eci: 138.57
+  eci_ci_low: 136.65
+  eci_ci_high: 140.38
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen3-235B-A22B
   organization: Alibaba
   country: China
   release_date: '2025-04-28'
-  eci: 138.39
-  eci_ci_low: 136.07
+  eci: 138.38
+  eci_ci_low: 136.08
   eci_ci_high: 140.63
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
@@ -1246,27 +1255,27 @@ models:
   organization: Alibaba
   country: China
   release_date: '2025-07-30'
-  eci: 138.33
-  eci_ci_low: 135.64
-  eci_ci_high: 140.86
+  eci: 138.37
+  eci_ci_low: 135.84
+  eci_ci_high: 140.79
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen3-235B-A22B-Instruct (Jul 2025)
   organization: Alibaba
   country: China
   release_date: '2025-07-25'
-  eci: 137.94
-  eci_ci_low: 135.61
-  eci_ci_high: 140.02
+  eci: 137.96
+  eci_ci_low: 135.81
+  eci_ci_high: 140.11
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Grok 3
   organization: xAI
   country: United States of America
   release_date: '2025-04-09'
-  eci: 137.49
-  eci_ci_low: 135.57
-  eci_ci_high: 139.35
+  eci: 137.52
+  eci_ci_low: 135.64
+  eci_ci_high: 139.29
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen3-32B
@@ -1274,44 +1283,44 @@ models:
   country: China
   release_date: '2025-04-29'
   eci: 136.87
-  eci_ci_low: 134.46
-  eci_ci_high: 139.2
+  eci_ci_low: 134.39
+  eci_ci_high: 139.25
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: QwQ-32B
   organization: Alibaba
   country: China
   release_date: '2025-03-05'
-  eci: 136.48
-  eci_ci_low: 133.73
-  eci_ci_high: 139.06
+  eci: 136.52
+  eci_ci_low: 133.84
+  eci_ci_high: 139.08
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-4.5
   organization: OpenAI
   country: United States of America
   release_date: '2025-02-27'
-  eci: 136.45
-  eci_ci_low: 134.38
-  eci_ci_high: 138.4
+  eci: 136.4
+  eci_ci_low: 134.41
+  eci_ci_high: 138.42
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Qwen3-14B
   organization: Alibaba
   country: China
   release_date: '2025-04-29'
-  eci: 136.09
-  eci_ci_low: 133.32
-  eci_ci_high: 138.63
+  eci: 136.13
+  eci_ci_low: 133.45
+  eci_ci_high: 138.7
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-4.1
   organization: OpenAI
   country: United States of America
   release_date: '2025-04-14'
-  eci: 136.08
-  eci_ci_low: 134.1
-  eci_ci_high: 137.9
+  eci: 136.11
+  eci_ci_low: 134.23
+  eci_ci_high: 137.93
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 2.0 Pro
@@ -1319,88 +1328,88 @@ models:
   country: United States of America
   release_date: '2025-02-05'
   eci: 135.41
-  eci_ci_low: 132.66
-  eci_ci_high: 138.04
+  eci_ci_low: 132.78
+  eci_ci_high: 137.96
   model_accessibility: Hosted access (no API)
-  accessibility_group: Closed weights
-- name: o1-mini
-  organization: OpenAI
-  country: United States of America
-  release_date: '2024-09-12'
-  eci: 135.27
-  eci_ci_low: 133.11
-  eci_ci_high: 137.26
-  model_accessibility: API access
   accessibility_group: Closed weights
 - name: DeepSeek-V3 (Mar 2025)
   organization: DeepSeek
   country: China
   release_date: '2025-03-24'
-  eci: 135.25
-  eci_ci_low: 133.06
-  eci_ci_high: 137.35
+  eci: 135.27
+  eci_ci_low: 133.11
+  eci_ci_high: 137.3
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
+- name: o1-mini
+  organization: OpenAI
+  country: United States of America
+  release_date: '2024-09-12'
+  eci: 135.27
+  eci_ci_low: 133.09
+  eci_ci_high: 137.34
+  model_accessibility: API access
+  accessibility_group: Closed weights
 - name: gpt-oss-20b
   organization: OpenAI
   country: United States of America
   release_date: '2025-08-05'
-  eci: 134.93
-  eci_ci_low: 132.39
-  eci_ci_high: 137.31
+  eci: 134.97
+  eci_ci_low: 132.48
+  eci_ci_high: 137.29
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen3-30B-A3B-Instruct (Jul 2025)
   organization: Alibaba
   country: China
   release_date: '2025-07-29'
-  eci: 134.91
-  eci_ci_low: 132.02
-  eci_ci_high: 137.68
+  eci: 134.89
+  eci_ci_low: 132.07
+  eci_ci_high: 137.57
+  model_accessibility: Open weights (unrestricted)
+  accessibility_group: Open weights
+- name: Qwen3-30B-A3B
+  organization: Alibaba
+  country: China
+  release_date: '2025-04-29'
+  eci: 134.26
+  eci_ci_low: 131.46
+  eci_ci_high: 136.85
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-4.1 mini
   organization: OpenAI
   country: United States of America
   release_date: '2025-04-14'
-  eci: 134.21
-  eci_ci_low: 132.12
-  eci_ci_high: 136.11
+  eci: 134.26
+  eci_ci_low: 132.14
+  eci_ci_high: 136.19
   model_accessibility: API access
   accessibility_group: Closed weights
-- name: Qwen3-30B-A3B
-  organization: Alibaba
-  country: China
-  release_date: '2025-04-29'
-  eci: 134.18
-  eci_ci_low: 131.46
-  eci_ci_high: 136.71
-  model_accessibility: Open weights (unrestricted)
-  accessibility_group: Open weights
 - name: Gemini 2.0 Flash (Feb 2025)
   organization: Google DeepMind,Google
   country: United States of America
   release_date: '2025-02-05'
-  eci: 133.98
-  eci_ci_low: 131.62
-  eci_ci_high: 136.16
+  eci: 134.02
+  eci_ci_low: 131.73
+  eci_ci_high: 136.14
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 2.0 Flash Thinking (Jan 2025)
   organization: Google DeepMind,Google
   country: United States of America
   release_date: '2025-01-21'
-  eci: 133.66
-  eci_ci_low: 130.67
-  eci_ci_high: 136.34
+  eci: 133.68
+  eci_ci_low: 130.77
+  eci_ci_high: 136.3
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: o1-preview
   organization: OpenAI
   country: United States of America
   release_date: '2024-09-12'
-  eci: 133.6
-  eci_ci_low: 131.17
+  eci: 133.55
+  eci_ci_low: 131.13
   eci_ci_high: 135.83
   model_accessibility: API access
   accessibility_group: Closed weights
@@ -1408,9 +1417,9 @@ models:
   organization: Anthropic
   country: United States of America
   release_date: '2024-10-22'
-  eci: 133.33
-  eci_ci_low: 131.09
-  eci_ci_high: 135.4
+  eci: 133.28
+  eci_ci_low: 131.07
+  eci_ci_high: 135.41
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 2.5 Flash-Lite (Jun 2025)
@@ -1418,52 +1427,52 @@ models:
   country: United States of America
   release_date: '2025-06-17'
   eci: 133.02
-  eci_ci_low: 129.21
-  eci_ci_high: 136.5
+  eci_ci_low: 129.14
+  eci_ci_high: 136.62
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Mistral Medium 3
   organization: Mistral AI
   country: France
   release_date: '2025-05-07'
-  eci: 132.82
-  eci_ci_low: 130.24
-  eci_ci_high: 135.19
+  eci: 132.83
+  eci_ci_low: 130.25
+  eci_ci_high: 135.28
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Llama 4 Maverick
   organization: Meta AI
   country: United States of America
   release_date: '2025-04-06'
-  eci: 132.19
-  eci_ci_low: 129.88
-  eci_ci_high: 134.29
+  eci: 132.2
+  eci_ci_low: 129.79
+  eci_ci_high: 134.37
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Qwen3-8B
   organization: Alibaba
   country: China
   release_date: '2025-04-28'
-  eci: 132.1
-  eci_ci_low: 129.13
-  eci_ci_high: 134.75
+  eci: 132.2
+  eci_ci_low: 129.17
+  eci_ci_high: 135.04
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: DeepSeek-V3
   organization: DeepSeek
   country: China
   release_date: '2024-12-26'
-  eci: 131.65
-  eci_ci_low: 129.05
-  eci_ci_high: 133.96
+  eci: 131.64
+  eci_ci_low: 129.14
+  eci_ci_high: 134.03
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Qwen2.5-Max
   organization: Alibaba
   country: China
   release_date: '2025-01-25'
-  eci: 131.17
-  eci_ci_low: 128.46
+  eci: 131.16
+  eci_ci_low: 128.53
   eci_ci_high: 133.63
   model_accessibility: API access
   accessibility_group: Closed weights
@@ -1471,9 +1480,9 @@ models:
   organization: Google DeepMind
   country: United States of America
   release_date: '2024-09-24'
-  eci: 130.47
-  eci_ci_low: 127.75
-  eci_ci_high: 132.96
+  eci: 130.48
+  eci_ci_low: 127.83
+  eci_ci_high: 132.94
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude 3.5 Sonnet
@@ -1489,144 +1498,153 @@ models:
   organization: xAI
   country: United States of America
   release_date: '2024-12-12'
-  eci: 129.77
-  eci_ci_low: 126.96
-  eci_ci_high: 132.35
+  eci: 129.74
+  eci_ci_low: 127.05
+  eci_ci_high: 132.31
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Phi-4
   organization: Microsoft Research
   country: United States of America
   release_date: '2024-12-12'
-  eci: 129.24
-  eci_ci_low: 126.22
-  eci_ci_high: 131.92
+  eci: 129.29
+  eci_ci_low: 126.27
+  eci_ci_high: 132.05
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-4o (Nov 2024)
   organization: OpenAI
   country: United States of America
   release_date: '2024-11-20'
-  eci: 128.76
-  eci_ci_low: 126.06
-  eci_ci_high: 131.22
+  eci: 128.75
+  eci_ci_low: 126.0
+  eci_ci_high: 131.21
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-4o (May 2024)
   organization: OpenAI
   country: United States of America
   release_date: '2024-05-13'
-  eci: 128.14
-  eci_ci_low: 125.37
-  eci_ci_high: 130.69
+  eci: 128.11
+  eci_ci_low: 125.42
+  eci_ci_high: 130.67
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Llama 3.1-405B
   organization: Meta AI
   country: United States of America
   release_date: '2024-07-23'
-  eci: 127.89
-  eci_ci_low: 124.95
-  eci_ci_high: 130.53
+  eci: 127.92
+  eci_ci_low: 125.11
+  eci_ci_high: 130.54
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Llama 4 Scout
   organization: Meta AI
   country: United States of America
   release_date: '2025-04-05'
-  eci: 127.69
-  eci_ci_low: 124.89
-  eci_ci_high: 130.18
+  eci: 127.71
+  eci_ci_low: 125.02
+  eci_ci_high: 130.21
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Gemma 3 27B
   organization: Google DeepMind
   country: United States of America
   release_date: '2025-03-12'
-  eci: 127.56
-  eci_ci_low: 124.46
-  eci_ci_high: 130.33
+  eci: 127.61
+  eci_ci_low: 124.65
+  eci_ci_high: 130.4
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Qwen2.5-72B
   organization: Alibaba
   country: China
   release_date: '2024-09-19'
-  eci: 127.19
-  eci_ci_low: 124.37
-  eci_ci_high: 129.76
+  eci: 127.22
+  eci_ci_low: 124.38
+  eci_ci_high: 129.87
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-4o (Aug 2024)
   organization: OpenAI
   country: United States of America
   release_date: '2024-08-06'
-  eci: 127.09
-  eci_ci_low: 124.02
-  eci_ci_high: 129.83
+  eci: 127.18
+  eci_ci_low: 124.31
+  eci_ci_high: 129.86
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 1.5 Flash (Sep 2024)
   organization: Google DeepMind
   country: United States of America
   release_date: '2024-09-24'
-  eci: 127.01
-  eci_ci_low: 123.93
-  eci_ci_high: 129.76
+  eci: 127.04
+  eci_ci_low: 124.04
+  eci_ci_high: 129.8
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-4.1 nano
   organization: OpenAI
   country: United States of America
   release_date: '2025-04-14'
-  eci: 126.76
-  eci_ci_low: 123.71
-  eci_ci_high: 129.48
+  eci: 126.85
+  eci_ci_low: 124.01
+  eci_ci_high: 129.51
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Mistral Large 2 (Jul 2024)
   organization: Mistral AI
   country: France
   release_date: '2024-07-24'
-  eci: 126.43
-  eci_ci_low: 123.24
-  eci_ci_high: 129.34
+  eci: 126.48
+  eci_ci_low: 123.29
+  eci_ci_high: 129.39
   model_accessibility: Open weights (non-commercial)
   accessibility_group: Open weights
 - name: Llama 3.3 70B
   organization: Meta AI
   country: United States of America
   release_date: '2024-12-06'
-  eci: 126.18
-  eci_ci_low: 123.13
-  eci_ci_high: 128.89
+  eci: 126.2
+  eci_ci_low: 123.27
+  eci_ci_high: 128.85
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: GPT-4 Turbo (Apr 2024)
   organization: OpenAI
   country: United States of America
   release_date: '2024-04-09'
-  eci: 125.83
-  eci_ci_low: 122.73
-  eci_ci_high: 128.72
+  eci: 125.91
+  eci_ci_low: 122.95
+  eci_ci_high: 128.7
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude 3 Opus
   organization: Anthropic
   country: United States of America
   release_date: '2024-02-29'
-  eci: 125.58
-  eci_ci_low: 122.68
-  eci_ci_high: 128.25
+  eci: 125.6
+  eci_ci_low: 122.73
+  eci_ci_high: 128.19
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemini 1.5 Pro (May 2024)
   organization: Google DeepMind
   country: United States of America
   release_date: '2024-05-14'
-  eci: 125.39
-  eci_ci_low: 122.2
-  eci_ci_high: 128.29
+  eci: 125.46
+  eci_ci_low: 122.26
+  eci_ci_high: 128.38
+  model_accessibility: API access
+  accessibility_group: Closed weights
+- name: GPT-4 Turbo (Nov 2023)
+  organization: OpenAI
+  country: United States of America
+  release_date: '2024-01-25'
+  eci: 124.8
+  eci_ci_low: 121.62
+  eci_ci_high: 127.83
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude 3.5 Haiku
@@ -1634,17 +1652,8 @@ models:
   country: United States of America
   release_date: '2024-10-22'
   eci: 124.79
-  eci_ci_low: 121.61
-  eci_ci_high: 127.69
-  model_accessibility: API access
-  accessibility_group: Closed weights
-- name: GPT-4 Turbo (Nov 2023)
-  organization: OpenAI
-  country: United States of America
-  release_date: '2024-01-25'
-  eci: 124.74
-  eci_ci_low: 121.38
-  eci_ci_high: 127.73
+  eci_ci_low: 121.71
+  eci_ci_high: 127.62
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Llama 3.1-70B
@@ -1653,132 +1662,132 @@ models:
   release_date: '2024-07-23'
   eci: 124.72
   eci_ci_low: 121.5
-  eci_ci_high: 127.65
+  eci_ci_high: 127.66
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: GPT-4o mini
   organization: OpenAI
   country: United States of America
   release_date: '2024-07-18'
-  eci: 123.79
-  eci_ci_low: 120.62
-  eci_ci_high: 126.69
+  eci: 123.89
+  eci_ci_low: 120.84
+  eci_ci_high: 126.67
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Llama 3.2 90B
   organization: Meta AI
   country: United States of America
   release_date: '2024-09-24'
-  eci: 122.9
-  eci_ci_low: 119.11
-  eci_ci_high: 126.24
+  eci: 122.95
+  eci_ci_low: 119.29
+  eci_ci_high: 126.23
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Qwen2-72B
   organization: Alibaba
   country: China
   release_date: '2024-06-07'
-  eci: 122.36
-  eci_ci_low: 118.6
-  eci_ci_high: 125.69
+  eci: 122.41
+  eci_ci_low: 118.79
+  eci_ci_high: 125.59
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-4 (Mar 2023)
   organization: OpenAI
   country: United States of America
   release_date: '2023-03-14'
-  eci: 121.59
-  eci_ci_low: 117.75
-  eci_ci_high: 125.11
+  eci: 121.63
+  eci_ci_low: 117.88
+  eci_ci_high: 124.97
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Llama 3-70B
   organization: Meta AI
   country: United States of America
   release_date: '2024-04-18'
-  eci: 121.35
-  eci_ci_low: 117.55
-  eci_ci_high: 124.83
+  eci: 121.4
+  eci_ci_low: 117.61
+  eci_ci_high: 124.69
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: DeepSeek-V2 (MoE-236B, May 2024)
   organization: DeepSeek
   country: China
   release_date: '2024-05-07'
-  eci: 120.78
-  eci_ci_low: 113.8
-  eci_ci_high: 127.84
+  eci: 120.8
+  eci_ci_low: 114.31
+  eci_ci_high: 127.31
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Gemini 1.5 Flash (May 2024)
   organization: Google DeepMind
   country: United States of America
   release_date: '2024-05-23'
-  eci: 120.6
-  eci_ci_low: 116.59
-  eci_ci_high: 124.24
+  eci: 120.69
+  eci_ci_low: 116.8
+  eci_ci_high: 124.14
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Mistral Large
   organization: Mistral AI
   country: France
   release_date: '2024-02-26'
-  eci: 119.92
-  eci_ci_low: 115.64
-  eci_ci_high: 123.57
+  eci: 120.01
+  eci_ci_low: 116.04
+  eci_ci_high: 123.58
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-4 (Jun 2023)
   organization: OpenAI
   country: United States of America
   release_date: '2023-06-13'
-  eci: 119.91
-  eci_ci_low: 116.12
-  eci_ci_high: 123.3
+  eci: 119.92
+  eci_ci_low: 116.23
+  eci_ci_high: 123.28
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Claude 3 Sonnet
   organization: Anthropic
   country: United States of America
   release_date: '2024-02-29'
-  eci: 119.7
-  eci_ci_low: 115.7
-  eci_ci_high: 123.32
+  eci: 119.73
+  eci_ci_low: 115.85
+  eci_ci_high: 123.26
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Mixtral 8x22B
   organization: Mistral AI
   country: France
   release_date: '2024-04-17'
-  eci: 118.74
-  eci_ci_low: 114.49
-  eci_ci_high: 122.43
+  eci: 118.79
+  eci_ci_low: 114.4
+  eci_ci_high: 122.52
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Gemma 2 27B
   organization: Google DeepMind
   country: United States of America
   release_date: '2024-06-24'
-  eci: 118.66
-  eci_ci_low: 114.47
-  eci_ci_high: 122.36
+  eci: 118.73
+  eci_ci_low: 114.6
+  eci_ci_high: 122.35
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Qwen2.5-Coder-32B
   organization: Alibaba
   country: China
   release_date: '2024-09-18'
-  eci: 118.64
-  eci_ci_low: 109.55
-  eci_ci_high: 127.6
+  eci: 118.73
+  eci_ci_low: 110.48
+  eci_ci_high: 127.03
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Claude 3 Haiku
   organization: Anthropic
   country: United States of America
   release_date: '2024-03-07'
-  eci: 117.79
-  eci_ci_low: 113.64
+  eci: 117.86
+  eci_ci_low: 113.77
   eci_ci_high: 121.55
   model_accessibility: API access
   accessibility_group: Closed weights
@@ -1786,81 +1795,81 @@ models:
   organization: Anthropic
   country: United States of America
   release_date: '2023-07-11'
-  eci: 117.23
-  eci_ci_low: 112.84
-  eci_ci_high: 121.08
+  eci: 117.32
+  eci_ci_low: 113.06
+  eci_ci_high: 121.2
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: phi-3-small 7.4B
   organization: Microsoft
   country: United States of America
   release_date: '2024-04-23'
-  eci: 116.33
-  eci_ci_low: 110.64
-  eci_ci_high: 121.79
+  eci: 116.38
+  eci_ci_low: 110.57
+  eci_ci_high: 121.87
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: phi-3-medium 14B
   organization: Microsoft
   country: United States of America
   release_date: '2024-04-23'
-  eci: 114.18
-  eci_ci_low: 109.22
-  eci_ci_high: 118.62
+  eci: 114.26
+  eci_ci_low: 109.6
+  eci_ci_high: 118.52
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Claude Instant
   organization: Anthropic
   country: United States of America
   release_date: '2023-08-09'
-  eci: 114.08
-  eci_ci_low: 107.26
-  eci_ci_high: 120.23
+  eci: 114.22
+  eci_ci_low: 107.76
+  eci_ci_high: 120.06
   model_accessibility: API access
   accessibility_group: Closed weights
+- name: Mistral NeMo
+  organization: Mistral AI
+  country: France
+  release_date: '2024-07-18'
+  eci: 114.01
+  eci_ci_low: 109.14
+  eci_ci_high: 118.59
+  model_accessibility: Open weights (unrestricted)
+  accessibility_group: Open weights
 - name: PaLM 2-L
   organization: null
   country: null
   release_date: '2023-05-17'
-  eci: 113.98
-  eci_ci_low: 99.17
-  eci_ci_high: 129.56
+  eci: 113.99
+  eci_ci_low: 98.84
+  eci_ci_high: 129.83
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Qwen2.5-Coder-14B
   organization: null
   country: null
   release_date: '2024-09-18'
-  eci: 113.9
-  eci_ci_low: 105.06
-  eci_ci_high: 122.16
+  eci: 113.89
+  eci_ci_low: 105.01
+  eci_ci_high: 122.34
   model_accessibility: Unknown
   accessibility_group: Other
-- name: Mistral NeMo
-  organization: Mistral AI
-  country: France
-  release_date: '2024-07-18'
-  eci: 113.85
-  eci_ci_low: 108.56
-  eci_ci_high: 118.54
-  model_accessibility: Open weights (unrestricted)
-  accessibility_group: Open weights
 - name: Mixtral 8x7B
   organization: Mistral AI
   country: France
   release_date: '2023-12-11'
-  eci: 113.27
-  eci_ci_low: 108.23
-  eci_ci_high: 117.63
+  eci: 113.35
+  eci_ci_low: 108.5
+  eci_ci_high: 117.74
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: GPT-3.5 Turbo (Jan 2024)
   organization: OpenAI
   country: United States of America
   release_date: '2024-01-25'
-  eci: 112.94
-  eci_ci_low: 107.9
-  eci_ci_high: 117.41
+  eci: 112.97
+  eci_ci_low: 108.21
+  eci_ci_high: 117.22
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: GPT-3.5 Turbo (Nov 2023)
@@ -1868,169 +1877,169 @@ models:
   country: United States of America
   release_date: '2023-11-06'
   eci: 112.73
-  eci_ci_low: 107.52
-  eci_ci_high: 117.34
+  eci_ci_low: 107.65
+  eci_ci_high: 117.21
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Gemma 2 9B
   organization: Google DeepMind
   country: United States of America
   release_date: '2024-06-24'
-  eci: 112.46
-  eci_ci_low: 106.83
-  eci_ci_high: 117.29
+  eci: 112.51
+  eci_ci_low: 107.22
+  eci_ci_high: 117.38
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Llama 3.1-8B
   organization: Meta AI
   country: United States of America
   release_date: '2024-07-23'
-  eci: 110.95
-  eci_ci_low: 105.33
-  eci_ci_high: 115.89
+  eci: 110.97
+  eci_ci_low: 105.44
+  eci_ci_high: 115.87
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: phi-3-mini 3.8B
   organization: Microsoft
   country: United States of America
   release_date: '2024-04-23'
-  eci: 110.55
-  eci_ci_low: 104.09
-  eci_ci_high: 116.29
+  eci: 110.75
+  eci_ci_low: 104.58
+  eci_ci_high: 116.45
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Stable Beluga 2
   organization: Stability AI
   country: United Kingdom
   release_date: '2023-07-20'
-  eci: 109.59
-  eci_ci_low: 102.07
-  eci_ci_high: 116.37
+  eci: 109.7
+  eci_ci_low: 102.7
+  eci_ci_high: 116.19
   model_accessibility: Open weights (non-commercial)
   accessibility_group: Open weights
 - name: Llama 3-8B
   organization: Meta AI
   country: United States of America
   release_date: '2024-04-18'
-  eci: 109.2
-  eci_ci_low: 103.72
-  eci_ci_high: 114.18
+  eci: 109.27
+  eci_ci_low: 103.99
+  eci_ci_high: 113.89
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Qwen2.5-Coder (7B)
   organization: Alibaba
   country: China
   release_date: '2024-09-18'
-  eci: 107.8
-  eci_ci_low: 98.84
-  eci_ci_high: 115.98
+  eci: 107.74
+  eci_ci_low: 98.65
+  eci_ci_high: 115.94
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Falcon-180B
   organization: Technology Innovation Institute
   country: United Arab Emirates
   release_date: '2023-09-06'
-  eci: 107.17
-  eci_ci_low: 98.69
-  eci_ci_high: 115.32
+  eci: 107.25
+  eci_ci_low: 98.87
+  eci_ci_high: 114.78
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: GPT-3.5 Turbo (Jun 2023)
   organization: OpenAI
   country: United States of America
   release_date: '2023-06-13'
-  eci: 106.07
+  eci: 106.19
   eci_ci_low: 97.81
-  eci_ci_high: 113.61
+  eci_ci_high: 113.57
   model_accessibility: API access
   accessibility_group: Closed weights
 - name: Llama 2-70B
   organization: Meta AI
   country: United States of America
   release_date: '2023-07-18'
-  eci: 105.81
-  eci_ci_low: 99.73
-  eci_ci_high: 111.28
+  eci: 105.95
+  eci_ci_low: 100.05
+  eci_ci_high: 111.31
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Gemma 7B
   organization: Google DeepMind
   country: United States of America
   release_date: '2024-02-21'
-  eci: 103.32
-  eci_ci_low: 95.37
-  eci_ci_high: 110.09
+  eci: 103.5
+  eci_ci_low: 96.35
+  eci_ci_high: 110.04
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Mistral 7B v0.1
   organization: Mistral AI
   country: France
   release_date: '2023-09-27'
-  eci: 102.95
-  eci_ci_low: 95.35
-  eci_ci_high: 109.62
+  eci: 103.11
+  eci_ci_low: 95.78
+  eci_ci_high: 109.72
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Yi-9B
   organization: null
   country: null
   release_date: '2024-03-01'
-  eci: 102.41
-  eci_ci_low: 90.95
-  eci_ci_high: 112.55
+  eci: 102.48
+  eci_ci_low: 91.31
+  eci_ci_high: 112.19
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Qwen-14B
   organization: Alibaba
   country: China
   release_date: '2023-09-24'
-  eci: 101.93
-  eci_ci_low: 93.12
-  eci_ci_high: 109.53
+  eci: 102.18
+  eci_ci_low: 93.71
+  eci_ci_high: 109.75
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: LLaMA-65B
   organization: Meta AI
   country: United States of America
   release_date: '2023-02-24'
-  eci: 101.68
-  eci_ci_low: 93.11
-  eci_ci_high: 109.03
+  eci: 101.9
+  eci_ci_low: 94.02
+  eci_ci_high: 108.99
   model_accessibility: Open weights (non-commercial)
   accessibility_group: Open weights
 - name: DeepSeek-Coder-V2-Lite-Base
   organization: null
   country: null
   release_date: '2024-06-13'
-  eci: 99.63
-  eci_ci_low: 89.19
-  eci_ci_high: 108.86
+  eci: 99.88
+  eci_ci_low: 89.94
+  eci_ci_high: 108.77
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Falcon 2 11B
   organization: Technology Innovation Institute
   country: United Arab Emirates
   release_date: '2024-05-09'
-  eci: 99.51
-  eci_ci_low: 88.54
-  eci_ci_high: 109.23
+  eci: 99.73
+  eci_ci_low: 89.19
+  eci_ci_high: 109.02
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Nemotron-4 15B
   organization: Nvidia
   country: United States of America
   release_date: '2024-02-26'
-  eci: 99.49
-  eci_ci_low: 90.22
-  eci_ci_high: 107.56
+  eci: 99.63
+  eci_ci_low: 90.63
+  eci_ci_high: 107.45
   model_accessibility: Unreleased
   accessibility_group: Closed weights
 - name: internlm-20b
   organization: null
   country: null
   release_date: '2023-09-18'
-  eci: 99.14
-  eci_ci_low: 89.68
+  eci: 99.42
+  eci_ci_low: 90.06
   eci_ci_high: 107.5
   model_accessibility: Unknown
   accessibility_group: Other
@@ -2038,341 +2047,341 @@ models:
   organization: null
   country: null
   release_date: '2023-05-17'
-  eci: 98.33
-  eci_ci_low: 85.53
-  eci_ci_high: 109.87
+  eci: 98.5
+  eci_ci_low: 86.06
+  eci_ci_high: 110.17
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Qwen2.5-Coder-3B
   organization: null
   country: null
   release_date: '2024-09-18'
-  eci: 97.21
-  eci_ci_low: 83.52
-  eci_ci_high: 109.06
+  eci: 97.37
+  eci_ci_low: 83.78
+  eci_ci_high: 109.11
   model_accessibility: Unknown
   accessibility_group: Other
 - name: LLaMA-33B
   organization: Meta AI
   country: United States of America
   release_date: '2023-02-24'
-  eci: 96.86
-  eci_ci_low: 87.54
-  eci_ci_high: 104.99
+  eci: 97.02
+  eci_ci_low: 87.71
+  eci_ci_high: 105.08
   model_accessibility: Open weights (non-commercial)
   accessibility_group: Open weights
 - name: Llama 2-13B
   organization: Meta AI
   country: United States of America
   release_date: '2023-07-18'
-  eci: 96.76
-  eci_ci_low: 87.77
-  eci_ci_high: 104.54
+  eci: 96.92
+  eci_ci_low: 88.7
+  eci_ci_high: 104.39
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Phi-2
   organization: Microsoft
   country: United States of America
   release_date: '2023-12-12'
-  eci: 96.58
-  eci_ci_low: 86.83
-  eci_ci_high: 104.87
+  eci: 96.66
+  eci_ci_low: 87.34
+  eci_ci_high: 104.35
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: StarCoder 2 15B
   organization: Hugging Face,ServiceNow,Nvidia,BigCode
   country: United States of America
   release_date: '2024-02-20'
-  eci: 96.48
-  eci_ci_low: 85.13
-  eci_ci_high: 106.35
+  eci: 96.56
+  eci_ci_low: 85.52
+  eci_ci_high: 106.29
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Yi 6B
   organization: 01.AI
   country: China
   release_date: '2023-11-22'
-  eci: 94.65
-  eci_ci_low: 84.32
-  eci_ci_high: 103.49
+  eci: 94.81
+  eci_ci_low: 84.69
+  eci_ci_high: 103.46
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
-- name: Llama 2-34B
-  organization: Meta AI
-  country: United States of America
-  release_date: '2023-07-18'
-  eci: 94.21
-  eci_ci_low: 84.01
-  eci_ci_high: 102.84
-  model_accessibility: Unreleased
-  accessibility_group: Closed weights
 - name: PaLM 2-S
   organization: null
   country: null
   release_date: '2023-05-17'
-  eci: 94.15
-  eci_ci_low: 81.03
-  eci_ci_high: 105.84
+  eci: 94.55
+  eci_ci_low: 81.9
+  eci_ci_high: 106.4
   model_accessibility: Unknown
   accessibility_group: Other
+- name: Llama 2-34B
+  organization: Meta AI
+  country: United States of America
+  release_date: '2023-07-18'
+  eci: 94.48
+  eci_ci_low: 84.45
+  eci_ci_high: 102.9
+  model_accessibility: Unreleased
+  accessibility_group: Closed weights
 - name: Baichuan2-13B
   organization: Baichuan
   country: China
   release_date: '2023-09-06'
-  eci: 92.17
-  eci_ci_low: 81.31
-  eci_ci_high: 101.19
+  eci: 92.38
+  eci_ci_low: 81.88
+  eci_ci_high: 101.33
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: Falcon-40B
   organization: Technology Innovation Institute
   country: United Arab Emirates
   release_date: '2023-05-25'
-  eci: 91.11
-  eci_ci_low: 80.3
-  eci_ci_high: 100.36
+  eci: 91.31
+  eci_ci_low: 81.14
+  eci_ci_high: 100.1
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen2.5-Coder (1.5B)
   organization: Alibaba
   country: China
   release_date: '2024-09-18'
-  eci: 89.58
-  eci_ci_low: 76.66
-  eci_ci_high: 100.6
+  eci: 89.73
+  eci_ci_low: 77.04
+  eci_ci_high: 100.42
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen-7B
   organization: Alibaba
   country: China
   release_date: '2023-09-28'
-  eci: 89.41
-  eci_ci_low: 78.02
-  eci_ci_high: 98.89
+  eci: 89.69
+  eci_ci_low: 79.06
+  eci_ci_high: 98.85
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: LLaMA-13B
   organization: Meta AI
   country: United States of America
   release_date: '2023-02-24'
-  eci: 85.76
-  eci_ci_low: 73.92
-  eci_ci_high: 96.01
+  eci: 86.03
+  eci_ci_low: 74.67
+  eci_ci_high: 95.6
   model_accessibility: Open weights (non-commercial)
   accessibility_group: Open weights
 - name: MPT-30B
   organization: MosaicML
   country: United States of America
   release_date: '2023-06-22'
-  eci: 85.7
-  eci_ci_low: 73.44
-  eci_ci_high: 95.88
+  eci: 86.0
+  eci_ci_low: 74.67
+  eci_ci_high: 95.75
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: internlm-7b
   organization: null
   country: null
   release_date: '2023-07-05'
-  eci: 85.0
-  eci_ci_low: 72.46
-  eci_ci_high: 95.22
+  eci: 85.34
+  eci_ci_low: 73.33
+  eci_ci_high: 95.37
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Baichuan 2-7B
   organization: Baichuan
   country: China
   release_date: '2023-09-20'
-  eci: 84.05
-  eci_ci_low: 70.94
-  eci_ci_high: 94.93
+  eci: 84.29
+  eci_ci_low: 71.77
+  eci_ci_high: 94.73
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: INTELLECT-1
   organization: Prime Intellect,Hugging Face,Arcee AI
   country: United States of America
   release_date: '2024-11-29'
-  eci: 83.79
-  eci_ci_low: 70.83
-  eci_ci_high: 94.59
+  eci: 84.1
+  eci_ci_low: 71.53
+  eci_ci_high: 94.56
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Llama 2-7B
   organization: Meta AI
   country: United States of America
   release_date: '2023-07-18'
-  eci: 83.68
-  eci_ci_low: 71.14
-  eci_ci_high: 94.23
+  eci: 83.93
+  eci_ci_low: 72.11
+  eci_ci_high: 94.1
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: LLaMA-7B
   organization: Meta AI
   country: United States of America
   release_date: '2023-02-24'
-  eci: 77.9
-  eci_ci_low: 63.63
-  eci_ci_high: 89.84
+  eci: 78.15
+  eci_ci_low: 65.33
+  eci_ci_high: 89.41
   model_accessibility: Open weights (non-commercial)
   accessibility_group: Open weights
 - name: DeepSeek Coder 33B
   organization: DeepSeek,Peking University
   country: China
   release_date: '2023-11-02'
-  eci: 76.82
-  eci_ci_low: 60.76
-  eci_ci_high: 90.01
+  eci: 77.26
+  eci_ci_low: 62.19
+  eci_ci_high: 89.98
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: vicuna-13b-v1.1
   organization: null
   country: null
   release_date: '2023-04-12'
-  eci: 76.59
-  eci_ci_low: 61.79
-  eci_ci_high: 89.15
+  eci: 76.92
+  eci_ci_low: 62.43
+  eci_ci_high: 89.23
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Gemma 2B
   organization: Google DeepMind
   country: United States of America
   release_date: '2024-02-21'
-  eci: 76.36
-  eci_ci_low: 62.13
-  eci_ci_high: 88.08
+  eci: 76.6
+  eci_ci_low: 62.95
+  eci_ci_high: 88.15
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: CodeQwen1.5-7B
   organization: null
   country: null
   release_date: '2024-04-15'
-  eci: 75.44
-  eci_ci_low: 58.64
-  eci_ci_high: 89.56
+  eci: 75.91
+  eci_ci_low: 60.2
+  eci_ci_high: 88.86
   model_accessibility: Unknown
   accessibility_group: Other
 - name: chatglm2-6b
   organization: null
   country: null
   release_date: '2023-06-24'
-  eci: 74.26
-  eci_ci_low: 58.0
-  eci_ci_high: 87.7
+  eci: 74.63
+  eci_ci_low: 58.97
+  eci_ci_high: 87.55
   model_accessibility: Unknown
   accessibility_group: Other
 - name: MPT-7B
   organization: MosaicML
   country: United States of America
   release_date: '2023-05-05'
-  eci: 74.12
-  eci_ci_low: 59.49
-  eci_ci_high: 86.63
+  eci: 74.44
+  eci_ci_low: 60.27
+  eci_ci_high: 86.67
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Falcon-7B
   organization: Technology Innovation Institute
   country: United Arab Emirates
   release_date: '2023-04-24'
-  eci: 73.82
-  eci_ci_low: 58.52
-  eci_ci_high: 86.6
+  eci: 74.1
+  eci_ci_low: 59.62
+  eci_ci_high: 86.21
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: StarCoder 2 7B
   organization: Hugging Face,ServiceNow,Nvidia,BigCode
   country: United States of America
   release_date: '2024-02-20'
-  eci: 73.1
-  eci_ci_low: 55.87
-  eci_ci_high: 87.38
+  eci: 73.45
+  eci_ci_low: 57.02
+  eci_ci_high: 87.22
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: XGen-7B
   organization: Salesforce
   country: United States of America
   release_date: '2023-06-27'
-  eci: 70.95
-  eci_ci_low: 54.13
-  eci_ci_high: 84.87
+  eci: 71.36
+  eci_ci_low: 55.25
+  eci_ci_high: 84.65
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Phi-1.5
   organization: Microsoft
   country: United States of America
   release_date: '2023-09-11'
-  eci: 68.97
-  eci_ci_low: 51.43
-  eci_ci_high: 83.77
+  eci: 69.41
+  eci_ci_low: 52.31
+  eci_ci_high: 84.04
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Qwen2.5-Coder-0.5B
   organization: null
   country: null
   release_date: '2024-09-18'
-  eci: 68.69
-  eci_ci_low: 49.41
-  eci_ci_high: 84.35
+  eci: 69.11
+  eci_ci_low: 50.27
+  eci_ci_high: 84.06
   model_accessibility: Unknown
   accessibility_group: Other
 - name: DeepSeek Coder 6.7B
   organization: DeepSeek,Peking University
   country: China
   release_date: '2023-11-02'
-  eci: 68.08
-  eci_ci_low: 49.44
-  eci_ci_high: 82.78
+  eci: 68.56
+  eci_ci_low: 50.56
+  eci_ci_high: 83.18
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: StarCoder 2 3B
   organization: Hugging Face,ServiceNow,Nvidia,BigCode
   country: United States of America
   release_date: '2024-02-22'
-  eci: 67.24
-  eci_ci_low: 47.43
-  eci_ci_high: 83.06
+  eci: 67.56
+  eci_ci_low: 49.2
+  eci_ci_high: 82.28
   model_accessibility: Open weights (restricted use)
   accessibility_group: Open weights
 - name: open_llama_7b
   organization: null
   country: null
   release_date: '2023-06-07'
-  eci: 65.0
-  eci_ci_low: 46.32
-  eci_ci_high: 80.06
+  eci: 65.38
+  eci_ci_low: 48.54
+  eci_ci_high: 79.93
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Qwen-1_8B
   organization: null
   country: null
   release_date: '2023-11-30'
-  eci: 60.51
-  eci_ci_low: 41.74
-  eci_ci_high: 76.35
+  eci: 60.86
+  eci_ci_low: 42.56
+  eci_ci_high: 76.01
   model_accessibility: Unknown
   accessibility_group: Other
 - name: RedPajama-INCITE-7B-Base
   organization: null
   country: null
   release_date: '2023-05-04'
-  eci: 58.47
-  eci_ci_low: 37.99
-  eci_ci_high: 75.5
+  eci: 58.95
+  eci_ci_low: 40.15
+  eci_ci_high: 75.18
   model_accessibility: Unknown
   accessibility_group: Other
 - name: Dolly 2.0-12b
   organization: Databricks
   country: United States of America
   release_date: '2023-04-11'
-  eci: 56.37
-  eci_ci_low: 35.39
-  eci_ci_high: 74.07
+  eci: 56.94
+  eci_ci_low: 37.6
+  eci_ci_high: 73.99
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights
 - name: Cerebras-GPT-13B
   organization: Cerebras Systems
   country: United States of America
   release_date: '2023-03-20'
-  eci: 49.94
-  eci_ci_low: 27.37
-  eci_ci_high: 68.41
+  eci: 50.44
+  eci_ci_low: 28.72
+  eci_ci_high: 68.83
   model_accessibility: Open weights (unrestricted)
   accessibility_group: Open weights

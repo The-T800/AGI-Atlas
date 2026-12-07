@@ -15,6 +15,11 @@
   provider: Google DeepMind
   release_date: '2026-05-08'
   release_source: https://epoch.ai/data/benchmark_data.zip
+- id: amazon-ergo-ergo
+  name: Amazon Ergo [Ergo]
+  provider: Amazon
+  release_date: '2026-12-01'
+  release_source: https://epoch.ai/data/benchmark_data.zip
 - id: anthropic-opus-4-6-max
   name: Anthropic Opus 4.6 (Max)
   provider: Anthropic
@@ -904,6 +909,11 @@
   provider: ByteDance
   release_date: '2025-06-11'
   release_source: https://epoch.ai/data/benchmark_data.zip
+- id: doubao-seed-1-8-high-seed-1-8-high
+  name: Doubao Seed 1.8 (high) [seed-1.8_high]
+  provider: ByteDance
+  release_date: '2025-12-18'
+  release_source: https://epoch.ai/data/benchmark_data.zip
 - id: doubao-seed-2-0-lite-apr-2026-high-doubao-seed-2-0-lite-2604
   name: Doubao Seed 2.0 Lite (Apr 2026, high) [doubao-seed-2.0-lite-260428_high]
   provider: ByteDance
@@ -1462,6 +1472,11 @@
   name: GLM-5.3 (max) [glm-5.3_max]
   provider: Z.ai (Zhipu AI)
   release_date: '2026-08-14'
+  release_source: https://epoch.ai/data/benchmark_data.zip
+- id: glm-5-4-max-glm-5-4-max
+  name: GLM-5.4 (max) [glm-5.4_max]
+  provider: Z.ai (Zhipu AI)
+  release_date: '2026-11-23'
   release_source: https://epoch.ai/data/benchmark_data.zip
 - id: glm-5-glm-5
   name: GLM-5 [glm-5]
@@ -2201,6 +2216,11 @@
 - id: gpt-6-2-sol-max
   name: GPT-6.2 Sol (Max)
   provider: OpenAI
+- id: gpt-6-2-sol-max-gpt-6-2-sol-max
+  name: GPT-6.2 Sol (max) [gpt-6.2-sol_max]
+  provider: OpenAI
+  release_date: '2026-11-17'
+  release_source: https://epoch.ai/data/benchmark_data.zip
 - id: gpt-6-2-sol-medium
   name: GPT-6.2 Sol (Medium)
   provider: OpenAI
@@ -3058,6 +3078,11 @@
 - id: moatless-tools-gpt-4-o-2024-05-13
   name: Moatless Tools + GPT 4o (2024-05-13)
   provider: OpenAI
+- id: muse-ember-max-muse-ember-1-0-max
+  name: Muse Ember (max) [muse-ember-1.0_max]
+  provider: Meta AI
+  release_date: '2026-11-09'
+  release_source: https://epoch.ai/data/benchmark_data.zip
 - id: muse-spark-1-1-muse-spark-1-1
   name: Muse Spark 1.1 [muse-spark-1.1]
   provider: Meta AI
@@ -3634,6 +3659,11 @@
 - id: qwen-3-8-27-b-xhigh
   name: Qwen3.8-27B (XHigh)
   provider: Alibaba
+- id: qwen-3-8-27-b-xhigh-qwen-3-8-27-b-xhigh
+  name: Qwen3.8 27B (xhigh) [qwen3.8-27b_xhigh]
+  provider: Alibaba
+  release_date: '2026-08-14'
+  release_source: https://epoch.ai/data/benchmark_data.zip
 - id: qwen-3-8-b-qwen-3-8-b
   name: Qwen3-8B [qwen3-8b]
   provider: Alibaba
@@ -3827,6 +3857,9 @@
 - id: tinyllamachat
   name: TinyLlamaChat
   provider: Meta
+- id: tufa-labs
+  name: Tufa Labs
+  provider: ARC Prize 2026
 - id: tulu-3-t-lu-3-70-b-llama-3-1-tulu-3-70-b-dpo
   name: Tulu 3 (Tülu 3) 70B [Llama-3.1-Tulu-3-70B-DPO]
   provider: Allen Institute for AI,University of Washington
@@ -3856,6 +3889,9 @@
   provider: 01.AI
   release_date: '2023-11-02'
   release_source: https://epoch.ai/data/benchmark_data.zip
+- id: yi-chia-chen-fields-model
+  name: Yi-Chia Chen @ Fields Model
+  provider: ARC Prize 2026
 - id: 0-pi-0-fast-fine-tuned-36
   name: π0\pi_{0} + FAST (fine-tuned) [36]
   provider: 来源未单独标注

@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "generatedAt": "2026-11-24T14:51:18.628Z",
+  "generatedAt": "2026-12-01T18:47:36.661Z",
   "datasets": [
     {
       "id": "v1_Semi_Private",
@@ -230,8 +230,8 @@
       "providerId": "Meta",
       "providerDisplayName": "Meta",
       "providerColor": "#e43ba2ff",
-      "score": 0.0438,
-      "costPerTask": 0.0078,
+      "score": 0.043333333333333335,
+      "costPerTask": 0.0077488917,
       "resultsUrl": "",
       "display": true
     },
@@ -679,8 +679,8 @@
       "providerId": "DeepSeek",
       "providerDisplayName": "DeepSeek",
       "providerColor": "#4d6bfeff",
-      "score": 0.2121,
-      "costPerTask": 0.0464,
+      "score": 0.21,
+      "costPerTask": 0.0458946734,
       "resultsUrl": "",
       "display": true
     },
@@ -712,7 +712,7 @@
       "providerDisplayName": "xAI",
       "providerColor": "#ff1ed9",
       "score": 0.165,
-      "costPerTask": 0.0099,
+      "costPerTask": 0.009863853,
       "resultsUrl": "",
       "display": true
     },
@@ -759,8 +759,8 @@
       "providerId": "OpenAI",
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
-      "score": 0.4433,
-      "costPerTask": 1.6382,
+      "score": 0.4166666666666667,
+      "costPerTask": 1.5399292,
       "resultsUrl": "",
       "display": true
     },
@@ -808,7 +808,7 @@
       "providerDisplayName": "Mistral",
       "providerColor": "#ffffff",
       "score": 0.05,
-      "costPerTask": 0.0399,
+      "costPerTask": 0.03988709,
       "resultsUrl": "",
       "display": true
     },
@@ -823,8 +823,8 @@
       "providerId": "Mistral",
       "providerDisplayName": "Mistral",
       "providerColor": "#ffffff",
-      "score": 0.0591,
-      "costPerTask": 0.1015,
+      "score": 0.055,
+      "costPerTask": 0.09438826,
       "resultsUrl": "",
       "display": true
     },
@@ -839,8 +839,8 @@
       "providerId": "Mistral",
       "providerDisplayName": "Mistral",
       "providerColor": "#ffffff",
-      "score": 0.0612,
-      "costPerTask": 0.0989,
+      "score": 0.06,
+      "costPerTask": 0.09689126,
       "resultsUrl": "",
       "display": true
     },
@@ -920,7 +920,7 @@
       "providerDisplayName": "xAI",
       "providerColor": "#ff1ed9",
       "score": 0.6667,
-      "costPerTask": 1.0136,
+      "costPerTask": 1.01360886,
       "resultsUrl": "",
       "display": true
     },
@@ -1048,7 +1048,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.2633,
-      "costPerTask": 0.0135,
+      "costPerTask": 0.0135380675,
       "resultsUrl": "",
       "display": true
     },
@@ -1064,7 +1064,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.0533,
-      "costPerTask": 0.0057,
+      "costPerTask": 0.00569195,
       "resultsUrl": "",
       "display": true
     },
@@ -1128,7 +1128,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.015,
-      "costPerTask": 0.0015,
+      "costPerTask": 0.0015438115,
       "resultsUrl": "",
       "display": true
     },
@@ -1257,7 +1257,7 @@
       "providerDisplayName": "Anthropic",
       "providerColor": "#f93c32ff",
       "score": 0.6367,
-      "costPerTask": 0.5193,
+      "costPerTask": 0.51932085,
       "resultsUrl": "",
       "display": true,
       "displayLabel": false
@@ -1274,7 +1274,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.7017,
-      "costPerTask": 4.7785,
+      "costPerTask": 4.77847365,
       "resultsUrl": "",
       "display": true
     },
@@ -1388,7 +1388,7 @@
       "providerDisplayName": "xAI",
       "providerColor": "#ff1ed9",
       "score": 0.485,
-      "costPerTask": 0.0307,
+      "costPerTask": 0.030724801,
       "resultsUrl": "",
       "display": true
     },
@@ -1436,7 +1436,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.5767,
-      "costPerTask": 0.3149,
+      "costPerTask": 0.3148720125,
       "resultsUrl": "",
       "display": true
     },
@@ -1452,7 +1452,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.7283,
-      "costPerTask": 0.674,
+      "costPerTask": 0.6672907,
       "resultsUrl": "",
       "display": true
     },
@@ -1580,7 +1580,7 @@
       "providerDisplayName": "Anthropic",
       "providerColor": "#f93c32ff",
       "score": 0.8,
-      "costPerTask": 1.47,
+      "costPerTask": 1.46754655,
       "resultsUrl": "",
       "display": true
     },
@@ -1660,7 +1660,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.8617,
-      "costPerTask": 0.96,
+      "costPerTask": 0.952327005,
       "resultsUrl": "",
       "display": true
     },
@@ -2640,7 +2640,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.3417,
-      "costPerTask": 0.04,
+      "costPerTask": 0.03954057,
       "resultsUrl": "/results/openai-gpt-5-6-luna",
       "display": true
     },
@@ -2656,7 +2656,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.565,
-      "costPerTask": 0.06,
+      "costPerTask": 0.05783868,
       "resultsUrl": "/results/openai-gpt-5-6-luna",
       "display": true
     },
@@ -2672,7 +2672,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.765,
-      "costPerTask": 0.13,
+      "costPerTask": 0.12970722,
       "resultsUrl": "/results/openai-gpt-5-6-luna",
       "display": true
     },
@@ -2688,7 +2688,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.8767,
-      "costPerTask": 0.21,
+      "costPerTask": 0.20557391,
       "resultsUrl": "/results/openai-gpt-5-6-luna",
       "display": true
     },
@@ -2704,7 +2704,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.88,
-      "costPerTask": 0.32,
+      "costPerTask": 0.31926932,
       "resultsUrl": "/results/openai-gpt-5-6-luna",
       "display": true
     },
@@ -3152,7 +3152,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.78,
-      "costPerTask": 0.027887351999999997,
+      "costPerTask": 0.027887352,
       "resultsUrl": "/results/openai-gpt-5-6-luna-2026-07-30",
       "display": true
     },
@@ -3200,7 +3200,7 @@
       "providerDisplayName": "OpenAI",
       "providerColor": "#1e93ffff",
       "score": 0.03333333333333333,
-      "costPerTask": 0.004658280000000002,
+      "costPerTask": 0.00465828,
       "resultsUrl": "/results/openai-gpt-5-6-luna-2026-07-30",
       "display": true
     },
@@ -4336,7 +4336,7 @@
       "providerDisplayName": "Anthropic",
       "providerColor": "#f93c32ff",
       "score": 0.89,
-      "costPerTask": 0.05132828800000002,
+      "costPerTask": 0.051328288,
       "resultsUrl": "/results/anthropic-claude-haiku-5-5",
       "display": true
     },
@@ -4560,7 +4560,7 @@
       "providerDisplayName": "NVIDIA",
       "providerColor": "#76B900",
       "score": 0.02,
-      "costPerTask": 0.0037998400000000014,
+      "costPerTask": 0.00379984,
       "resultsUrl": "/results/nvidia-nemotron-3-5-super-vl-120b-a12b",
       "display": true
     },
@@ -4880,7 +4880,7 @@
       "providerDisplayName": "Google",
       "providerColor": "#4ecc30ff",
       "score": 0.975,
-      "costPerTask": 0.40691867999999987,
+      "costPerTask": 0.40691868,
       "resultsUrl": "/results/google-gemini-4-carbon",
       "display": true
     },
