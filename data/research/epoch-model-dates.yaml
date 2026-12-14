@@ -1,7 +1,7 @@
 source_id: epoch-benchmarks
 source_url: https://epoch.ai/data/benchmark_data.zip
-source_sha256: 919bb5633df2849c2f3c74bfee49465d6b1ce8e9a38bc287ce68e99f1808b17d
-observed_on: '2026-12-07'
+source_sha256: 9cc2173f7e7af8abc9b0a33ad070ce4550fa0045fdf65d8736d7539868ab3eed
+observed_on: '2026-12-14'
 source_file: benchmark_data.zip/model_metadata.csv
 license: CC-BY 4.0（压缩包 README）
 notes: name 为 Epoch 的 model_group；release_date 为模型发布日期，不是评测日期；源表未给出日期或同组版本日期不一致时为
@@ -279,11 +279,11 @@ models:
   release_date: '2025-11-24'
   model_versions:
   - claude-opus-4-5-20251101
-  - claude-opus-4-5-20251101_128K
   - claude-opus-4-5-20251101_16K
   - claude-opus-4-5-20251101_32K
   - claude-opus-4-5-20251101_48K
   - claude-opus-4-5-20251101_59K
+  - claude-opus-4-5-20251101_60K
   - claude-opus-4-5-20251101_64K
   - claude-opus-4-5-20251101_8K
   - claude-opus-4-5-20251101_high
@@ -1389,6 +1389,16 @@ models:
   - gpt-6.2-sol_medium
   - gpt-6.2-sol_unknown
   - gpt-6.2-sol_xhigh
+- name: GPT-6.3 Astra
+  organization: OpenAI
+  release_date: '2026-12-11'
+  model_versions:
+  - gpt-6.3-astra_high
+  - gpt-6.3-astra_low
+  - gpt-6.3-astra_max
+  - gpt-6.3-astra_medium
+  - gpt-6.3-astra_unknown
+  - gpt-6.3-astra_xhigh
 - name: GPT-J-6B
   organization: EleutherAI,LAION
   release_date: '2021-08-05'
@@ -1756,8 +1766,18 @@ models:
   organization: Google DeepMind
   release_date: '2026-04-02'
   model_versions:
+  - gemma-4-31B-it-self-hosted
+  - gemma-4-31B-it-self-hosted_none
+  - gemma-4-31B-it-self-hosted_unknown
   - gemma-4-31b-it
   - gemma-4-31b-it_minimal
+- name: Gemma 4 31B IT QAT
+  organization: Google DeepMind
+  release_date: '2026-06-05'
+  model_versions:
+  - gemma-4-31B-it-qat-w4a16-ct
+  - gemma-4-31B-it-qat-w4a16-ct_none
+  - gemma-4-31B-it-qat-w4a16-ct_unknown
 - name: Gemma 7B
   organization: Google DeepMind
   release_date: '2024-02-21'
@@ -2536,6 +2556,17 @@ models:
   - muse-ember-1.0_minimal
   - muse-ember-1.0_unknown
   - muse-ember-1.0_xhigh
+- name: Muse Ember 1.1
+  organization: Meta AI
+  release_date: '2026-12-08'
+  model_versions:
+  - muse-ember-1.1_high
+  - muse-ember-1.1_low
+  - muse-ember-1.1_max
+  - muse-ember-1.1_medium
+  - muse-ember-1.1_minimal
+  - muse-ember-1.1_unknown
+  - muse-ember-1.1_xhigh
 - name: Muse Glimmer
   organization: Meta AI
   release_date: '2026-08-10'
@@ -3176,6 +3207,15 @@ models:
   model_versions:
   - qwen3.8-max-0902_unknown
   - qwen3.8-max-0902_xhigh
+- name: Qwen4-35B-A3B
+  organization: Alibaba
+  release_date: '2026-12-04'
+  model_versions:
+  - Qwen4-35B-A3B_high
+  - Qwen4-35B-A3B_low
+  - Qwen4-35B-A3B_none
+  - Qwen4-35B-A3B_unknown
+  - Qwen4-35B-A3B_xhigh
 - name: Qwen4-Max
   organization: Alibaba
   release_date: '2026-11-16'
@@ -3306,6 +3346,13 @@ models:
   release_date: null
   model_versions:
   - T5-Small
+- name: Tencent Hy4
+  organization: Tencent
+  release_date: '2026-11-04'
+  model_versions:
+  - hy4-fp8-modal_high
+  - hy4-fp8-modal_none
+  - hy4-fp8-modal_unknown
 - name: Tencent Hy4 preview
   organization: Tencent
   release_date: '2026-08-28'
